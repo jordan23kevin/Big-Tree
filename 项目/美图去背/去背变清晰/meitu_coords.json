@@ -1,0 +1,69 @@
+{
+  "reference": {
+    "window": {
+      "left": 1280,
+      "top": 0,
+      "width": 1280,
+      "height": 1440
+    },
+    "clicks": {
+      "AI_tools": {
+        "type": "rel",
+        "rel_x": 44,
+        "rel_y": 138,
+        "desc": "AI工具"
+      },
+      "smart_cutout": {
+        "type": "rel",
+        "rel_x": 182,
+        "rel_y": 252,
+        "desc": "智慧去背"
+      },
+      "save_path": {
+        "type": "rel",
+        "desc": "保存路径输入框",
+        "rel_x": 894,
+        "rel_y": 556,
+        "legacy_abs_x": 2174,
+        "legacy_abs_y": 556,
+        "note": "converted from legacy absolute coordinate; click uses current window rect"
+      },
+      "AI_enhance": {
+        "type": "rel",
+        "desc": "AI变清晰",
+        "rel_x": 958,
+        "rel_y": 723,
+        "legacy_abs_x": 2238,
+        "legacy_abs_y": 723,
+        "note": "converted from legacy absolute coordinate; click uses current window rect"
+      },
+      "save_button": {
+        "type": "rel",
+        "desc": "保存按钮",
+        "rel_x": 953,
+        "rel_y": 984,
+        "legacy_abs_x": 2233,
+        "legacy_abs_y": 984,
+        "note": "converted from legacy absolute coordinate; click uses current window rect"
+      },
+      "overwrite": {
+        "type": "rel",
+        "desc": "覆盖确认",
+        "rel_x": 797,
+        "rel_y": 787,
+        "legacy_abs_x": 2077,
+        "legacy_abs_y": 787,
+        "note": "converted from legacy absolute coordinate; click uses current window rect"
+      },
+      "dont_save": {
+        "type": "rel",
+        "desc": "不保存(Ctrl+W弹窗)",
+        "rel_x": 1094,
+        "rel_y": 111,
+        "legacy_abs_x": 2374,
+        "legacy_abs_y": 111,
+        "note": "converted from legacy absolute coordinate; click uses current window rect"
+      }
+    }
+  }
+}
