@@ -1285,6 +1285,40 @@ async def full_flow_v2(
 
     print(f"  已勾选 {len(matched)} 个站点")
 
+    # 第三步：扫描并取消不在白名单中的已勾选站点（防止残留选中）
+    cleanup = await page.evaluate("""(whitelist) => {
+        const panel = document.querySelector('[class*="ST_dropdownPanel"]');
+        if (!panel) return {error: 'no dropdown panel'};
+        const viewH = 168;
+        const totalH = panel.scrollHeight;
+        const removed = [];
+        for (let st = 0; st <= totalH; st += viewH) {
+            panel.scrollTop = st;
+            const lis = panel.querySelectorAll('li');
+            for (const li of lis) {
+                const text = li.textContent.trim();
+                if (text === '全选') continue;
+                const label = li.querySelector('[data-testid="beast-core-checkbox"]');
+                const isChecked = label ? label.getAttribute('data-checked') === 'true' : false;
+                if (isChecked && !whitelist.includes(text)) {
+                    const checkIcon = li.querySelector('[data-testid="beast-core-checkbox-checkIcon"]');
+                    if (checkIcon) {
+                        li.scrollIntoView({block: 'center'});
+                        checkIcon.click();
+                        removed.push(text);
+                    }
+                }
+            }
+        }
+        panel.scrollTop = 0;
+        return {removed};
+    }""", list(matched))
+
+    if cleanup.get('removed') and len(cleanup['removed']) > 0:
+        print(f"  ⚠ 已取消 {len(cleanup['removed'])} 个非白名单站点: {json.dumps(cleanup['removed'], ensure_ascii=False)}")
+    else:
+        print("  ✅ 无多余站点，校验通过")
+
     # 关闭下拉框
     await page.mouse.click(800, 400)
     await asyncio.sleep(0.5)

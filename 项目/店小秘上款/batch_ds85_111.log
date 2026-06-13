@@ -1,0 +1,291 @@
+[run_batch_v3] ✅ 已替换 do_doubao_send → v3 工业版
+
+要跑的 SKU: ['DS0079', 'DS0081', 'DS0082', 'DS0083', 'DS0084', 'DS0085', 'DS0086', 'DS0087', 'DS0088', 'DS0089', 'DS0090', 'DS0091', 'DS0092', 'DS0093', 'DS0094', 'DS0095', 'DS0096', 'DS0097', 'DS0098', 'DS0099', 'DS0100', 'DS0101', 'DS0102', 'DS0103', 'DS0104', 'DS0105', 'DS0106', 'DS0107', 'DS0110', 'DS0111']
+共 30 个
+✅ State 已重置，共 30 个 SKU
+✅ 已连接 CDP，共 2 个页面
+✅ 找到豆包页: https://www.doubao.com/chat/38429341269695490
+
+==================================================
+[1/30] === DS0079 ===
+==================================================
+
+=== DS0079 ===
+  reference
+✅ DS0079 完成
+
+==================================================
+[2/30] === DS0081 ===
+==================================================
+
+=== DS0081 ===
+  reference
+✅ DS0081 完成
+
+==================================================
+[3/30] === DS0082 ===
+==================================================
+
+=== DS0082 ===
+  reference
+✅ DS0082 完成
+
+==================================================
+[4/30] === DS0083 ===
+==================================================
+
+=== DS0083 ===
+  reference
+✅ DS0083 完成
+
+==================================================
+[5/30] === DS0084 ===
+==================================================
+
+=== DS0084 ===
+  reference
+✅ DS0084 完成
+
+==================================================
+[6/30] === DS0085 ===
+==================================================
+
+=== DS0085 ===
+  doubao_send
+  [doubao_v3] Upload area cleared for DS0085
+  [doubao_v3] WARNING: verify_upload count mismatch for DS0085, continuing anyway
+  [doubao_v3] Upload still in progress after 25s, continuing...
+  [doubao_v3] Sent for DS0085
+  reference
+✅ DS0085 完成
+
+==================================================
+[7/30] === DS0086 ===
+==================================================
+
+=== DS0086 ===
+  reference
+✅ DS0086 完成
+
+==================================================
+[8/30] === DS0087 ===
+==================================================
+
+=== DS0087 ===
+  doubao_send
+  [doubao_v3] Upload area cleared for DS0087
+  [doubao_v3] WARNING: verify_upload count mismatch for DS0087, continuing anyway
+  [doubao_v3] Upload still in progress after 25s, continuing...
+  [doubao_v3] Sent for DS0087
+  reference
+✅ DS0087 完成
+
+==================================================
+[9/30] === DS0088 ===
+==================================================
+
+=== DS0088 ===
+  doubao_send
+  [doubao_v3] Upload area cleared for DS0088
+  [doubao_v3] WARNING: verify_upload count mismatch for DS0088, continuing anyway
+  [doubao_v3] Upload still in progress after 25s, continuing...
+  [doubao_v3] Sent for DS0088
+  reference
+✅ DS0088 完成
+
+==================================================
+[10/30] === DS0089 ===
+==================================================
+
+=== DS0089 ===
+  doubao_send
+  [doubao_v3] Upload area cleared for DS0089
+  [doubao_v3] WARNING: verify_upload count mismatch for DS0089, continuing anyway
+  [doubao_v3] Upload still in progress after 25s, continuing...
+  [doubao_v3] Sent for DS0089
+  reference
+✅ DS0089 完成
+
+==================================================
+[11/30] === DS0090 ===
+==================================================
+
+=== DS0090 ===
+  doubao_send
+  [doubao_v3] Upload area cleared for DS0090
+  [doubao_v3] WARNING: verify_upload count mismatch for DS0090, continuing anyway
+  [doubao_v3] Upload still in progress after 25s, continuing...
+  [doubao_v3] Sent for DS0090
+  reference
+✅ DS0090 完成
+
+==================================================
+[12/30] === DS0091 ===
+==================================================
+
+=== DS0091 ===
+  doubao_send
+  [doubao_v3] Upload area cleared for DS0091
+  [doubao_v3] WARNING: verify_upload count mismatch for DS0091, continuing anyway
+  [doubao_v3] Upload still in progress after 25s, continuing...
+  [doubao_v3] Sent for DS0091
+  reference
+✅ DS0091 完成
+
+==================================================
+[13/30] === DS0092 ===
+==================================================
+
+=== DS0092 ===
+  doubao_send
+  [doubao_v3] Upload area cleared for DS0092
+  [doubao_v3] WARNING: verify_upload count mismatch for DS0092, continuing anyway
+  [doubao_v3] Upload still in progress after 25s, continuing...
+  [doubao_v3] Sent for DS0092
+  reference
+✅ DS0092 完成
+
+==================================================
+[14/30] === DS0093 ===
+==================================================
+
+=== DS0093 ===
+  doubao_send
+  [doubao_v3] Upload area cleared for DS0093
+  [doubao_v3] WARNING: verify_upload count mismatch for DS0093, continuing anyway
+  [doubao_v3] Upload still in progress after 25s, continuing...
+  [doubao_v3] Sent for DS0093
+  reference
+✅ DS0093 完成
+
+==================================================
+[15/30] === DS0094 ===
+==================================================
+
+=== DS0094 ===
+  doubao_send
+❌ DS0094 失败: Page.bring_to_front: Target page, context or browser has been closed
+
+==================================================
+[16/30] === DS0095 ===
+==================================================
+
+=== DS0095 ===
+  doubao_send
+❌ DS0095 失败: Page.bring_to_front: Target page, context or browser has been closed
+
+==================================================
+[17/30] === DS0096 ===
+==================================================
+
+=== DS0096 ===
+  doubao_send
+❌ DS0096 失败: Page.bring_to_front: Target page, context or browser has been closed
+
+==================================================
+[18/30] === DS0097 ===
+==================================================
+
+=== DS0097 ===
+  doubao_send
+❌ DS0097 失败: Page.bring_to_front: Target page, context or browser has been closed
+
+==================================================
+[19/30] === DS0098 ===
+==================================================
+
+=== DS0098 ===
+  doubao_send
+❌ DS0098 失败: Page.bring_to_front: Target page, context or browser has been closed
+
+==================================================
+[20/30] === DS0099 ===
+==================================================
+
+=== DS0099 ===
+  doubao_send
+❌ DS0099 失败: Page.bring_to_front: Target page, context or browser has been closed
+
+==================================================
+[21/30] === DS0100 ===
+==================================================
+
+=== DS0100 ===
+  doubao_send
+❌ DS0100 失败: Page.bring_to_front: Target page, context or browser has been closed
+
+==================================================
+[22/30] === DS0101 ===
+==================================================
+
+=== DS0101 ===
+  doubao_send
+❌ DS0101 失败: Page.bring_to_front: Target page, context or browser has been closed
+
+==================================================
+[23/30] === DS0102 ===
+==================================================
+
+=== DS0102 ===
+  doubao_send
+❌ DS0102 失败: Page.bring_to_front: Target page, context or browser has been closed
+
+==================================================
+[24/30] === DS0103 ===
+==================================================
+
+=== DS0103 ===
+  doubao_send
+❌ DS0103 失败: Page.bring_to_front: Target page, context or browser has been closed
+
+==================================================
+[25/30] === DS0104 ===
+==================================================
+
+=== DS0104 ===
+  doubao_send
+❌ DS0104 失败: Page.bring_to_front: Target page, context or browser has been closed
+
+==================================================
+[26/30] === DS0105 ===
+==================================================
+
+=== DS0105 ===
+  doubao_send
+❌ DS0105 失败: Page.bring_to_front: Target page, context or browser has been closed
+
+==================================================
+[27/30] === DS0106 ===
+==================================================
+
+=== DS0106 ===
+  doubao_send
+❌ DS0106 失败: Page.bring_to_front: Target page, context or browser has been closed
+
+==================================================
+[28/30] === DS0107 ===
+==================================================
+
+=== DS0107 ===
+  doubao_send
+❌ DS0107 失败: Page.bring_to_front: Target page, context or browser has been closed
+
+==================================================
+[29/30] === DS0110 ===
+==================================================
+
+=== DS0110 ===
+  doubao_send
+❌ DS0110 失败: Page.bring_to_front: Target page, context or browser has been closed
+
+==================================================
+[30/30] === DS0111 ===
+==================================================
+
+=== DS0111 ===
+  doubao_send
+❌ DS0111 失败: Page.bring_to_front: Target page, context or browser has been closed
+
+==================================================
+批量完成！成功: 14, 失败: 16
+==================================================

@@ -1,10 +1,9 @@
 model:
   provider: custom
   base_url: https://ark.cn-beijing.volces.com/api/coding/v3
-  api_key: ark-fdeef1f4-8c32-4af8-b183-db9aa780e201-2af1a
-  default: ark-code-latest
-  context_length: 200000
-  mode: chat_completions
+  api_key: "ark-fdeef1f4-8c32-4af8-b183-db9aa780e201-2af1a"
+  default: deepseek-v4-pro
+  context_length: 1000000
 
 tools:
   computer_use:

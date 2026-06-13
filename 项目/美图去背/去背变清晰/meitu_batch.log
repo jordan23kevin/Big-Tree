@@ -1,0 +1,24 @@
+Meitu v3.0 | 260610
+========================================
+[1/5] Rename sources...
+  Renamed: 0
+[2/5] Archive processed sources...
+[3/5] Scan new images...
+  New: 2
+[4/5] Process 2 images...
+
+  [1/2] 260610_50.png
+  Ready(2.4s)
+    [OK] 4096x4096
+  Archived source: 260610_50.png
+  -> DS0110/260610-0110.png
+
+  [2/2] 260610_51.png
+  Wait 3.4s
+    [OK] 4096x4096
+  Archived source: 260610_51.png
+  -> DS0111/260610-0111.png
+[5/5] Clean up...
+  Done
+
+Done

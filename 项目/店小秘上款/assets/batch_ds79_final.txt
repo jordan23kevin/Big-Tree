@@ -1,0 +1,71 @@
+跳过无图: DS0108, DS0109
+
+DS0079~DS0111 有效 31 个
+========================================
+
+>>> [1/31] DS0079
+
+=== DS0079 ===
+  [WARN] quoteEdit page not found, re-do reference from scratch
+  reference
+  title_fill
+  CN filled (94 chars used)
+  EN filled (194 chars used)
+  color
+  Colors: ['白色']
+    ✗ 取消 黑色
+  images
+  SKC rows: ['白色', '黑色']
+  Row 0 (白色): OK (白正2_副本.jpg)
+  Row 1 (黑色): no images, skipping
+  category
+  Tree: ['所有分类', '未分类', '2026', '6月', '05', '08', '10', '模板图片']
+  skc_code
+  SKC modal handled: filled DS0079 (all visible inputs)
+  pre_publish
+  Pre-publish check done
+  publish
+  [OK] DS0079 已发布
+=== DS0079 Done ===
+[OK] DS0079 ✅
+
+>>> [2/31] DS0080
+
+=== DS0080 ===
+  reference
+  title_fill
+  CN filled (96 chars used)
+  EN filled (206 chars used)
+  color
+  Colors: ['白色']
+    ✗ 取消 黑色
+  images
+  SKC rows: ['白色']
+  Row 0 (白色): OK (白正2_副本.jpg)
+  category
+  Tree: ['所有分类', '未分类', '2026', '6月', '05', '08', '10', '模板图片']
+  skc_code
+  SKC modal handled: filled DS0080 (all visible inputs)
+  pre_publish
+  Pre-publish check done
+  publish
+  [OK] DS0080 已发布
+=== DS0080 Done ===
+[OK] DS0080 ✅
+
+>>> [3/31] DS0081
+
+=== DS0081 ===
+  reference
+  images
+  SKC rows: ['白色', '黑色']
+  Row 0 (白色): OK (白正2_副本.jpg)
+  [FAIL] Row 1: upload failed, will refresh page
+  category
+  Error: Page.evaluate: Execution context was destroyed, most likely because of a navigation
+[SKIP] DS0081 ❌
+
+>>> [4/31] DS0082
+
+=== DS0082 ===
+  doubao_send

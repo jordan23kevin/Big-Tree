@@ -1,0 +1,278 @@
+==================================================
+Meitu Sticker v3.1
+Target X=2105 Y=620
+==================================================
+Unprocessed: 53
+  DS0059
+  DS0060
+  DS0061
+  DS0062
+  DS0063
+  DS0064
+  DS0065
+  DS0066
+  DS0067
+  DS0068
+  DS0069
+  DS0070
+  DS0071
+  DS0072
+  DS0073
+  DS0074
+  DS0075
+  DS0076
+  DS0077
+  DS0078
+  DS0079
+  DS0080
+  DS0081
+  DS0082
+  DS0083
+  DS0084
+  DS0085
+  DS0086
+  DS0087
+  DS0088
+  DS0089
+  DS0090
+  DS0091
+  DS0092
+  DS0093
+  DS0094
+  DS0095
+  DS0096
+  DS0097
+  DS0098
+  DS0099
+  DS0100
+  DS0101
+  DS0102
+  DS0103
+  DS0104
+  DS0105
+  DS0106
+  DS0107
+  DS0108
+  DS0109
+  DS0110
+  DS0111
+Start 3s...
+
+--- DS0059 (1/53) ---
+  Offset: move(+7,-37)
+  [OK] Loaded
+  [OK] (2097,718)
+  [OK] 1686KB
+  [TRACK] DS0059
+
+--- DS0060 (2/53) ---
+  Offset: move(-34,-83)
+  [OK] Loaded
+  [OK] (2056,672)
+  [OK] 1665KB
+  [TRACK] DS0060
+
+--- DS0061 (3/53) ---
+  Offset: move(+17,-65)
+  [OK] Loaded
+  [OK] (2107,690)
+10s 20s 30s 40s 50s   [FAIL] Timeout
+
+--- DS0062 (4/53) ---
+  Offset: move(+2,-96)
+[FAIL] File dialog
+
+--- DS0063 (5/53) ---
+  Offset: move(+3,-2)
+[FAIL] File dialog
+
+--- DS0064 (6/53) ---
+  Offset: move(+5,-7)
+[FAIL] File dialog
+
+--- DS0065 (7/53) ---
+  Offset: move(+13,-54)
+[FAIL] File dialog
+
+--- DS0066 (8/53) ---
+  Offset: move(+17,+21)
+[FAIL] File dialog
+
+--- DS0067 (9/53) ---
+  Offset: move(-1,-8)
+[FAIL] File dialog
+
+--- DS0068 (10/53) ---
+  Offset: move(+1,+19)
+[FAIL] File dialog
+
+--- DS0069 (11/53) ---
+  Offset: move(+19,-34)
+[FAIL] File dialog
+
+--- DS0070 (12/53) ---
+  Offset: move(-4,-31)
+[FAIL] File dialog
+
+--- DS0071 (13/53) ---
+  Offset: move(+3,-50)
+[FAIL] File dialog
+
+--- DS0072 (14/53) ---
+  Offset: move(+3,-47)
+[FAIL] File dialog
+
+--- DS0073 (15/53) ---
+  Offset: move(+0,+27)
+[FAIL] File dialog
+
+--- DS0074 (16/53) ---
+  Offset: move(+2,-54)
+[FAIL] File dialog
+
+--- DS0075 (17/53) ---
+  Offset: move(+18,-14)
+[FAIL] File dialog
+
+--- DS0076 (18/53) ---
+  Offset: move(-2,-33)
+[FAIL] File dialog
+
+--- DS0077 (19/53) ---
+  Offset: move(-2,+14)
+[FAIL] File dialog
+
+--- DS0078 (20/53) ---
+  Offset: move(+3,-22)
+[FAIL] File dialog
+
+--- DS0079 (21/53) ---
+  Offset: move(+7,+23)
+[FAIL] File dialog
+
+--- DS0080 (22/53) ---
+  Offset: move(-10,+20)
+[FAIL] File dialog
+
+--- DS0081 (23/53) ---
+  Offset: move(+1,-109)
+[FAIL] File dialog
+
+--- DS0082 (24/53) ---
+  Offset: move(+5,-47)
+[FAIL] File dialog
+
+--- DS0083 (25/53) ---
+  Offset: move(-21,-53)
+[FAIL] File dialog
+
+--- DS0084 (26/53) ---
+  Offset: move(+0,+24)
+[FAIL] File dialog
+
+--- DS0085 (27/53) ---
+  Offset: move(+5,+22)
+[FAIL] File dialog
+
+--- DS0086 (28/53) ---
+  Offset: move(+2,-32)
+[FAIL] File dialog
+
+--- DS0087 (29/53) ---
+  Offset: move(+14,+17)
+[FAIL] File dialog
+
+--- DS0088 (30/53) ---
+  Offset: move(+0,-5)
+[FAIL] File dialog
+
+--- DS0089 (31/53) ---
+  Offset: move(+5,+17)
+[FAIL] File dialog
+
+--- DS0090 (32/53) ---
+  Offset: move(+2,+24)
+[FAIL] File dialog
+
+--- DS0091 (33/53) ---
+  Offset: move(+8,+23)
+[FAIL] File dialog
+
+--- DS0092 (34/53) ---
+  Offset: move(+10,+23)
+[FAIL] File dialog
+
+--- DS0093 (35/53) ---
+  Offset: move(+7,-54)
+[FAIL] File dialog
+
+--- DS0094 (36/53) ---
+  Offset: move(+10,+0)
+[FAIL] File dialog
+
+--- DS0095 (37/53) ---
+  Offset: move(+9,+10)
+[FAIL] File dialog
+
+--- DS0096 (38/53) ---
+  Offset: move(+5,+24)
+[FAIL] File dialog
+
+--- DS0097 (39/53) ---
+  Offset: move(+6,+7)
+[FAIL] File dialog
+
+--- DS0098 (40/53) ---
+  Offset: move(-5,+22)
+[FAIL] File dialog
+
+--- DS0099 (41/53) ---
+  Offset: move(-3,-51)
+[FAIL] File dialog
+
+--- DS0100 (42/53) ---
+  Offset: move(+5,+24)
+[FAIL] File dialog
+
+--- DS0101 (43/53) ---
+  Offset: move(+9,+20)
+[FAIL] File dialog
+
+--- DS0102 (44/53) ---
+  Offset: move(+1,-32)
+[FAIL] File dialog
+
+--- DS0103 (45/53) ---
+  Offset: move(+5,-7)
+[FAIL] File dialog
+
+--- DS0104 (46/53) ---
+  Offset: move(-34,-83)
+[FAIL] File dialog
+
+--- DS0105 (47/53) ---
+  Offset: move(+1,-109)
+[FAIL] File dialog
+
+--- DS0106 (48/53) ---
+  Offset: move(-2,-33)
+[FAIL] File dialog
+
+--- DS0107 (49/53) ---
+  Offset: move(+2,-54)
+[FAIL] File dialog
+
+[SKIP] DS0108
+
+[SKIP] DS0109
+
+--- DS0110 (52/53) ---
+  Offset: move(+3,-47)
+[FAIL] File dialog
+
+--- DS0111 (53/53) ---
+  Offset: move(+17,-65)
+[FAIL] File dialog
+
+=== Done: 2/53 ===
+完成！美图已保留查看

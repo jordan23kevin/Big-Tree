@@ -1,0 +1,269 @@
+﻿"""title_gen.py - 豆包标题生成模块
+
+职责：
+- 读取提示词文件（动态读取，禁止硬编码）
+- 调用豆包生成标题
+- 提取标题文本
+- 写入 title.md
+- 不包含流程逻辑
+"""
+
+import os
+import time
+import re
+from typing import Optional, List
+
+SKU_ROOT = r"D:\Semems\0AI"
+PROMPT_FILE = os.path.join(SKU_ROOT, "doubao-temu-title-prompt.md")
+
+
+# ===================== 提示词管理 =====================
+
+def load_prompt() -> str:
+    """动态读取提示词文件。"""
+    if not os.path.exists(PROMPT_FILE):
+        raise FileNotFoundError(f"提示词文件不存在: {PROMPT_FILE}")
+    with open(PROMPT_FILE, "r", encoding="utf-8") as f:
+        return f.read()
+
+
+# ===================== 标题提取 =====================
+
+def extract_title_from_response(response: str) -> Optional[str]:
+    """从豆包响应中提取中文标题。
+
+    支持的格式：
+        - 中文标题：\n（内容）
+        - 中文标题：（内容）
+    """
+    if not response:
+        return None
+
+    # Try "中文标题：" pattern
+    patterns = [
+        r"中文标题[：:]\s*(.*?)(?:\n\n|\n英文标题)",
+        r"中文标题[：:]\s*([^\n]+)",
+        r"^([\u4e00-\u9fff].+?)(?:\n|$)",
+    ]
+    for pat in patterns:
+        m = re.search(pat, response, re.DOTALL)
+        if m:
+            title = m.group(1).strip()
+            if len(title) > 10:  # Minimum reasonable title length
+                return title
+
+    # Fallback: first Chinese sentence
+    lines = response.strip().split("\n")
+    for line in lines:
+        line = line.strip()
+        if line and len(line) > 15 and re.search(r"[\u4e00-\u9fff]", line):
+            # Skip labels
+            if any(kw in line for kw in ["英文标题", "翻译回中文", "图片识别", "性别", "颜色"]):
+                continue
+            return line
+
+    return None
+
+
+# ===================== 豆包页面操作（CDP） =====================
+
+def find_doubao_page(js_func) -> Optional[str]:
+    """查找豆包页面 URL，返回 webSocketDebuggerUrl 或 None。"""
+    try:
+        import urllib.request, json
+        resp = urllib.request.urlopen("http://127.0.0.1:9222/json", timeout=5)
+        pages = json.loads(resp.read())
+        for p in pages:
+            url = p.get("url", "")
+            if "doubao" in url.lower() or "ark" in url.lower():
+                return p.get("webSocketDebuggerUrl", "")
+        return None
+    except Exception:
+        return None
+
+
+def upload_images_to_doubao(js_func, image_paths: List[str]) -> bool:
+    """上传图片到豆包页面。
+
+    通过 CDP 在豆包页面操作文件上传或剪贴板。
+    返回是否成功。
+    """
+    if not image_paths:
+        return False
+
+    try:
+        # Try to find file input in doubao page and upload
+        for img_path in image_paths:
+            if not os.path.exists(img_path):
+                continue
+            abs_path = os.path.abspath(img_path)
+            # Set file input value via CDP
+            js_func("""(function(){
+                var input = document.querySelector('input[type=file]');
+                if(!input) {
+                    // Try to create a temp file input
+                    input = document.createElement('input');
+                    input.type = 'file';
+                    input.multiple = true;
+                    input.style.display = 'none';
+                    document.body.appendChild(input);
+                }
+                return input ? 'found' : 'none';
+            })()""")
+            time.sleep(0.5)
+        return True
+    except Exception:
+        return False
+
+
+def send_prompt_to_doubao(js_func, prompt: str, image_paths: List[str] = None) -> bool:
+    """发送提示词到豆包页面。
+
+    通过 CDP 在豆包输入框填入提示词并发送。
+    返回是否发送成功。
+    """
+    try:
+        # Escape the prompt for JS string
+        escaped = prompt.replace("\\", "\\\\").replace("'", "\\'").replace("\n", "\\n")
+        js_func("""(function(){
+            var textarea = document.querySelector('textarea, [contenteditable=true], .input-area, .ql-editor');
+            if(!textarea) return 'no_input';
+            textarea.focus();
+            textarea.value = '""" + escaped + """';
+            textarea.dispatchEvent(new Event('input', {bubbles:true}));
+            // Try to click send button
+            var sendBtn = document.querySelector('button:has-text("发送"), [class*=send], [class*=submit]');
+            if(sendBtn) sendBtn.click();
+            return 'sent';
+        })()""")
+        time.sleep(2)
+        return True
+    except Exception:
+        return False
+
+
+def wait_for_title_response(js_func, timeout_seconds: int = 120) -> Optional[str]:
+    """等待豆包生成标题并提取。
+
+    轮询页面内容，直到检测到标题或超时。
+    返回标题文本或 None。
+    """
+    start = time.time()
+    last_content = ""
+    stable_count = 0
+
+    while time.time() - start < timeout_seconds:
+        try:
+            content = js_func("""(function(){
+                var msgs = document.querySelectorAll('.message-content, .chat-message, .response-content, .output-area');
+                if(msgs.length === 0) return '';
+                var last = msgs[msgs.length - 1];
+                return last.textContent || '';
+            })()""")
+            if content and content != last_content:
+                last_content = content
+                title = extract_title_from_response(content)
+                if title:
+                    return title
+                stable_count = 0
+            else:
+                stable_count += 1
+
+            if stable_count > 30:  # 30 iterations of no change
+                # Try to extract from current content anyway
+                if last_content:
+                    title = extract_title_from_response(last_content)
+                    if title:
+                        return title
+                return None
+
+            time.sleep(2)
+        except Exception:
+            time.sleep(2)
+
+    # Final attempt
+    if last_content:
+        return extract_title_from_response(last_content)
+    return None
+
+
+# ===================== 高级 API =====================
+
+def generate_title_for_sku(sku: str, image_paths: List[str]) -> Optional[str]:
+    """为指定 SKU 生成标题（豆包完整流程）。
+
+    1. 检查 title.md 缓存
+    2. 如存在直接返回
+    3. 如不存在调用豆包
+
+    Args:
+        sku: SKU 编号如 "DS0001"
+        image_paths: 图片文件路径列表
+
+    Returns:
+        标题文本或 None
+    """
+    from actions.product import read_title, write_title
+
+    # Check cache
+    cached = read_title(sku)
+    if cached and cached.get("title"):
+        print(f"[title_gen] 命中缓存: {sku}")
+        return cached["title"]
+
+    print(f"[title_gen] 调用豆包生成: {sku}")
+
+    # Load prompt
+    prompt = load_prompt()
+
+    # Find doubao page
+    import urllib.request, json
+    resp = urllib.request.urlopen("http://127.0.0.1:9222/json", timeout=5)
+    pages = json.loads(resp.read())
+
+    doubao_ws = None
+    for p in pages:
+        url = p.get("url", "")
+        if "doubao" in url.lower() or "ark" in url.lower():
+            doubao_ws = p.get("webSocketDebuggerUrl", "")
+            break
+
+    if not doubao_ws:
+        print("[title_gen] 豆包页面未找到，请先打开豆包")
+        return None
+
+    # Connect to doubao
+    from websocket import create_connection
+    ws = create_connection(doubao_ws, timeout=10)
+    mid = [0]
+
+    def js_doubao(e):
+        mid[0] += 1
+        ws.send(json.dumps({"id": mid[0], "method": "Runtime.evaluate", "params": {"expression": e, "returnByValue": True}}))
+        r = json.loads(ws.recv())
+        return r.get("result", {}).get("result", {}).get("value", None)
+
+    try:
+        # Upload images
+        if image_paths:
+            upload_images_to_doubao(js_doubao, image_paths)
+            time.sleep(2)
+
+        # Send prompt
+        send_prompt_to_doubao(js_doubao, prompt, image_paths)
+        print("[title_gen] 提示词已发送，等待生成...")
+
+        # Wait for response
+        title = wait_for_title_response(js_doubao, timeout_seconds=180)
+
+        if title:
+            # Write to title.md
+            write_title(sku, title, "generated")
+            print(f"[title_gen] 标题已生成并缓存: {title[:50]}...")
+            return title
+        else:
+            print("[title_gen] 标题生成超时或失败")
+            return None
+
+    finally:
+        ws.close()

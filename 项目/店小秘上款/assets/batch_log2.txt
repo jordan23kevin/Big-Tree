@@ -1,0 +1,64 @@
+跳过（无图）: DS0108, DS0109
+==================================================
+继续：DS0079 ~ DS0111（有效 31 个）
+==================================================
+
+>>> [1/31] DS0079
+
+=== DS0079 ===
+  doubao_send
+  [doubao] Upload still in progress after 25s, continuing...
+  [doubao] Sent for DS0079
+  reference
+  title_extract
+  title_fill
+  CN filled (94 chars used)
+  EN filled (194 chars used)
+  color
+  Colors: ['白色']
+    ✗ 取消 黑色
+  images
+  SKC rows: ['白色']
+  [FAIL] Row 0: upload count mismatch, will refresh page
+  category
+  Error: Page.evaluate: Execution context was destroyed, most likely because of a navigation
+[SKIP] DS0079 ❌ 跳过继续
+
+>>> [2/31] DS0080
+
+=== DS0080 ===
+  doubao_send
+  [doubao] Upload still in progress after 25s, continuing...
+  [doubao] Sent for DS0080
+  reference
+[SKIP] DS0080 ❌ 跳过继续
+
+>>> [3/31] DS0081
+
+=== DS0081 ===
+  doubao_send
+  [doubao] Upload still in progress after 25s, continuing...
+  [doubao] Sent for DS0081
+  reference
+  title_extract
+  title_fill
+  CN filled (111 chars used)
+  EN filled (198 chars used)
+  color
+  Colors: ['白色']
+    ✗ 取消 黑色
+  images
+  SKC rows: ['白色']
+  [FAIL] Row 0: upload count mismatch, will refresh page
+  category
+  Error: Page.evaluate: Execution context was destroyed, most likely because of a navigation
+[SKIP] DS0081 ❌ 跳过继续
+
+>>> [4/31] DS0082
+
+=== DS0082 ===
+  doubao_send
+  [doubao] Upload still in progress after 25s, continuing...
+  [doubao] Sent for DS0082
+  reference
+  title_extract

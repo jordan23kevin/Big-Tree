@@ -1,0 +1,52 @@
+{
+  "dianxiaomi_url": "https://www.dianxiaomi.com/web/home",
+  "username": "",
+  "password": "",
+  "title_rules": {
+    "prefix": "",
+    "suffix": "",
+    "separator": " ",
+    "max_keywords": 3
+  },
+  "retry": {
+    "max_retries": 3,
+    "delay_seconds": 5
+  },
+  "browser": {
+    "type": "chromium",
+    "headless": false,
+    "cdp_port": 9222
+  }
+}
+{
+  "dianxiaomi_url": "https://www.dianxiaomi.com/web/home",
+  "username": "",
+  "password": "",
+  "title_rules": {
+    "prefix": "",
+    "suffix": "",
+    "separator": " ",
+    "max_keywords": 3
+  },
+  "retry": {
+    "max_retries": 3,
+    "delay_seconds": 5
+  },
+  "browser": {
+    "type": "chromium",
+    "headless": false,
+    "cdp_port": 9222
+  },
+  "v3_recovery": {
+    "enabled": true,
+    "max_repair_attempts": 3,
+    "fallback_strategy": ["text", "role", "css", "xpath", "rescan"],
+    "scan_on_start": true,
+    "log_repairs": true
+  },
+  "pages": {
+    "product_list": "https://www.dianxiaomi.com/web/popTemu/pageList/online",
+    "product_add": "https://www.dianxiaomi.com/web/popTemu/add"
+  },
+  "version": "3.0.0"
+}

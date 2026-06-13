@@ -1,0 +1,25 @@
+跳过（无图）: DS0108, DS0109
+==================================================
+继续：DS0079 ~ DS0111（有效 31 个）
+==================================================
+
+>>> [1/31] DS0079
+
+=== DS0079 ===
+  [WARN] quoteEdit page not found, re-do reference from scratch
+  reference
+  category
+  Tree: ['所有分类', '未分类', '2026', '6月', '05', '08', '10', '模板图片']
+  skc_code
+  SKC modal handled: filled DS0079 (all visible inputs)
+  pre_publish
+  Pre-publish check done
+  publish
+  [OK] DS0079 已发布
+=== DS0079 Done ===
+[OK] DS0079 ✅
+
+>>> [2/31] DS0080
+
+=== DS0080 ===
+  doubao_send

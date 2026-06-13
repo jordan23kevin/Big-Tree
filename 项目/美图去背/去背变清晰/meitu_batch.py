@@ -1,4 +1,4 @@
-# 运行规范: E:\Codex\完美运行脚本\去背变清晰\运行规范.md
+# 运行规范: E:\Hermes\项目\美图去背\去背变清晰\运行规范.md
 # 每次运行前必须阅读该规范
 """美图秀秀 v3.0 — 日期命名 + MD5追踪 + 归档"""
 import ctypes, time, subprocess, os, sys, io, json, hashlib
@@ -12,13 +12,13 @@ except: pass
 u = ctypes.windll.user32
 
 # ── 路径 ────────────────────────────────────────────
-SRC = r"D:\Semems\2印花\ai\Lovart"
-DST_SAVE = os.path.join(SRC, "已处理")
-DST_ARCHIVE = os.path.join(SRC, "美图秀秀去背已归档")
-DST_OAI = r"D:\Semems\0AI"
-CFG = r"E:\Codex\完美运行脚本\去背变清晰\meitu_coords.json"
-EXE = r"D:\Program Files\MeituApp\MeituApp\XiuXiu\XiuXiu.exe"
-TRACK = os.path.join(SRC, ".meitu_track.json")
+SRC = "D:/Semems/2印花/ai/Lovart/raw"
+DST_SAVE = "D:/Semems/2印花/ai/Lovart/raw/已处理"
+DST_ARCHIVE = "D:/Semems/2印花/ai/Lovart/美图秀秀去背已归档"
+DST_OAI = "D:/Semems/0AI"
+CFG = "E:/Hermes/项目/美图去背/去背变清晰/meitu_coords.json"
+EXE = "D:/Program Files/MeituApp/MeituApp/XiuXiu/XiuXiu.exe"
+TRACK = "D:/Semems/2印花/ai/Lovart/.meitu_track.json"
 MIN_W, MIN_H = 4000, 4000
 TODAY = time.strftime("%y%m%d")
 
@@ -223,7 +223,7 @@ def after_save(fname, md5):
 def wait_enabled(h, ref_time=None, timeout=30):
     if ref_time is not None:
         # 后续图不能只等首图+0.2；实测会在去背未完成时 Ctrl+S，导致保存弹窗没出现/0x0。
-        wait = max(ref_time + 1.0, 3.0)
+        wait = max(ref_time + 1.0, 2.0)
         print(f"  Wait {wait:.1f}s", flush=True)
         time.sleep(wait)
         return ref_time
@@ -244,15 +244,91 @@ def wait_enabled(h, ref_time=None, timeout=30):
         time.sleep(0.05)
     return 3.0
 
+def find_overwrite_dlg():
+    """查找"是否覆盖"确认弹窗。"""
+    found = [None]
+    def ep(h,l):
+        cls = ctypes.create_unicode_buffer(128); u.GetClassNameW(h, cls, 128)
+        ttl = ctypes.create_unicode_buffer(256); u.GetWindowTextW(h, ttl, 256)
+        if u.IsWindowVisible(h):
+            cv = cls.value or ""; tv = ttl.value or ""
+            if ("#32770" in cv or "Dialog" in cv) and ("确认" in tv or "覆盖" in tv or "另存为" in tv or "Confirm" in tv):
+                found[0] = h
+                return False
+        return True
+    W = ctypes.WINFUNCTYPE(wintypes.BOOL,wintypes.HWND,wintypes.LPARAM)
+    u.EnumWindows(W(ep), 0)
+    return found[0]
+
+def wait_overwrite_dialog(timeout=4):
+    """等待覆盖确认弹窗出现。"""
+    end = time.time() + timeout
+    while time.time() < end:
+        h = find_overwrite_dlg()
+        if h:
+            return h
+        time.sleep(0.15)
+    return None
+
+def click_dont_save():
+    """查找\"是否保存\"对话框并点击\"不保存\"，用窗口定位代替固定坐标。"""
+    end = time.time() + 3
+    while time.time() < end:
+        found = [None]
+        def ep(h,l):
+            cls = ctypes.create_unicode_buffer(128); u.GetClassNameW(h, cls, 128)
+            ttl = ctypes.create_unicode_buffer(256); u.GetWindowTextW(h, ttl, 256)
+            if u.IsWindowVisible(h):
+                cv = cls.value or ""; tv = ttl.value or ""
+                if ("#32770" in cv or "Dialog" in cv) and ("保存" in tv or "提示" in tv or "未保存" in tv):
+                    found[0] = h
+                    return False
+            return True
+        W = ctypes.WINFUNCTYPE(wintypes.BOOL,wintypes.HWND,wintypes.LPARAM)
+        u.EnumWindows(W(ep), 0)
+        dlg = found[0]
+        if dlg:
+            # 找到"不保存"按钮并点击
+            btn = u.FindWindowExW(dlg, None, "Button", "不保存")
+            if btn:
+                u.SendMessageW(btn, 0x00F5, 0, 0)  # BM_CLICK
+                return True
+            # fallback: 找第二个按钮（通常是不保存）
+            btns = []
+            def eb(h,l):
+                cls2 = ctypes.create_unicode_buffer(64); u.GetClassNameW(h, cls2, 64)
+                if "Button" in (cls2.value or ""):
+                    btns.append(h)
+                return True
+            u.EnumChildWindows(dlg, ctypes.WINFUNCTYPE(wintypes.BOOL,wintypes.HWND,wintypes.LPARAM)(eb), 0)
+            if len(btns) >= 2:
+                u.SendMessageW(btns[1], 0x00F5, 0, 0)  # 第二个按钮=不保存
+                return True
+        time.sleep(0.15)
+    return False
+
+def get_next_ds_folder():
+    """获取下一个 DS 文件夹路径并创建。"""
+    existing = [d for d in os.listdir(DST_OAI) if d.startswith("DS") and os.path.isdir(os.path.join(DST_OAI, d))]
+    next_num = 1
+    if existing:
+        nums = [int(d.replace("DS","")) for d in existing if d.replace("DS","").isdigit()]
+        if nums: next_num = max(nums) + 1
+    folder = f"DS{next_num:04d}"
+    folder_path = os.path.join(DST_OAI, folder)
+    os.makedirs(folder_path, exist_ok=True)
+    return folder_path, next_num
+
 # ── 保存流程 ────────────────────────────────────────
-def do_save():
+def do_save(save_path):
+    """保存流程：Ctrl+S→验证弹窗→保存到指定路径。"""
     h = fm()
     if not h:
         print("    [FAIL] Meitu window not found before save", flush=True)
         return False
     restore(h); focus(h)
 
-    # Ctrl+S 后必须确认保存弹窗出现；否则不要继续点路径/AI变清晰/保存按钮。
+    # Ctrl+S 后必须确认保存弹窗出现
     sv = None
     for attempt in range(2):
         ks()
@@ -270,14 +346,19 @@ def do_save():
 
     # 保存弹窗出现后再执行保存相关点击；坐标由 ck() 按当前窗口 rect 换算。
     h = fm() or sv
-    ck(h, "save_path"); time.sleep(0.2); ps(DST_SAVE); time.sleep(0.2)
+    ck(h, "save_path"); time.sleep(0.2)
+    # 全选路径框内容再粘贴，防止累加
+    kd(0x11); time.sleep(0.02); kd(0x41); time.sleep(0.02)
+    ku(0x41); time.sleep(0.02); ku(0x11); time.sleep(0.05)
+    ps(save_path); time.sleep(0.2)
     ck(h, "AI_enhance"); time.sleep(0.2)
     ck(h, "save_button"); time.sleep(6)
     return True
 
-def verify(fname):
+def verify(fname, output_dir=None):
+    if output_dir is None: output_dir = DST_SAVE
     base = os.path.splitext(fname)[0]
-    out = os.path.join(DST_SAVE, base+"_副本.png")
+    out = os.path.join(output_dir, base+"_副本.png")
     for _ in range(30):
         if os.path.exists(out) and os.path.getsize(out) > 100*1024:
             try:
@@ -287,6 +368,17 @@ def verify(fname):
                 pass
         time.sleep(0.5)
     return 0, 0, False
+
+def cleanup_output(fname):
+    """保存前删除已存在的副本文件，防止触发覆盖确认弹窗。"""
+    base = os.path.splitext(fname)[0]
+    out = os.path.join(DST_SAVE, base + "_副本.png")
+    if os.path.exists(out):
+        try:
+            os.remove(out)
+            print(f"    [CLEAN] Removed existing: {base}_副本.png", flush=True)
+        except:
+            pass
 
 # ── 归档到DS文件夹 ──────────────────────────────────
 def wait_file_released(path, timeout=20):
@@ -389,6 +481,19 @@ def main():
         for fname, md5, img_path in new_images:
             print(f"\n  [{ok+1}/{len(new_images)}] {fname}", flush=True)
 
+            # 直接创建 DS 文件夹，保存到最终位置
+            ds_folder, ds_num = get_next_ds_folder()
+            ds_file = f"{TODAY}-{ds_num:04d}.png"
+
+            # 保存前删除 DS 文件夹中已有的 _副本.png，防覆盖弹窗
+            for f in os.listdir(ds_folder):
+                if f.endswith("_副本.png"):
+                    try:
+                        os.remove(os.path.join(ds_folder, f))
+                        print(f"    [CLEAN] Removed old: {f}", flush=True)
+                    except:
+                        pass
+
             if first:
                 subprocess.run(["taskkill","/F","/IM","XiuXiu.exe"],capture_output=True,timeout=5)
                 time.sleep(2)
@@ -400,27 +505,49 @@ def main():
                 ck(h, "AI_tools"); time.sleep(0.5)
                 ck(h, "smart_cutout")
                 ref_unlock = wait_enabled(h)
-                if not do_save():
+                if not do_save(ds_folder):
                     print("    [FAIL] Save aborted", flush=True)
                     first = False
                     continue
                 first = False
             else:
-                h = fm(); restore(h); focus(h); kw(); time.sleep(1)
-                ck(h, "dont_save"); time.sleep(0.5)
-                subprocess.Popen([EXE, img_path]); time.sleep(3)
+                h = fm(); restore(h); focus(h); kw(); time.sleep(0.2)
+                if not click_dont_save():
+                    ck(h, "dont_save")
+                time.sleep(0.2)
+                subprocess.Popen([EXE, img_path])
+                # 等窗口出现就继续，不等满 3 秒
+                for _ in range(30):
+                    h2 = fm()
+                    if h2: break
+                    time.sleep(0.1)
                 h = fm(); restore(h); focus(h)
                 wait_enabled(h, ref_time=ref_unlock)
-                if not do_save():
+                if not do_save(ds_folder):
                     print("    [FAIL] Save aborted", flush=True)
                     continue
 
-            w, hh, ok_size = verify(fname)
+            w, hh, ok_size = verify(fname, ds_folder)
             if ok_size:
                 print(f"    [OK] {w}x{hh}", flush=True)
                 ok += 1
                 after_save(fname, md5)
-                archive_to_ds(single_file=os.path.basename(img_path).replace(".png","") + "_副本.png")
+                # 等文件稳定（修改时间不再变化），再关图
+                src_name = os.path.splitext(fname)[0] + "_副本.png"
+                src_path = os.path.join(ds_folder, src_name)
+                if os.path.exists(src_path):
+                    last_mtime = os.path.getmtime(src_path)
+                    for _ in range(20):
+                        time.sleep(0.25)
+                        if os.path.exists(src_path) and os.path.getmtime(src_path) == last_mtime:
+                            break
+                        last_mtime = os.path.getmtime(src_path)
+                    else:
+                        time.sleep(1)  # 超时保底
+                dst_path = os.path.join(ds_folder, ds_file)
+                if os.path.exists(src_path):
+                    os.rename(src_path, dst_path)
+                print(f"  -> DS{ds_num:04d}/{ds_file}", flush=True)
             else:
                 print(f"    [FAIL] {w}x{hh}", flush=True)
 
@@ -428,10 +555,7 @@ def main():
 
     # Step 5: Clear temp files
     print("[5/5] Clean up...", flush=True)
-    for f in os.listdir(DST_SAVE):
-        try: os.remove(os.path.join(DST_SAVE, f))
-        except: pass
-    print(f"  Temp folder cleared", flush=True)
+    print(f"  Done", flush=True)
 
     print(f"\nDone", flush=True)
 

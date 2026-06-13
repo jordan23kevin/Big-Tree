@@ -1,0 +1,59 @@
+[
+  {
+    "version": "v20260604_00",
+    "type": "agents",
+    "status": "baseline",
+    "priority": 10,
+    "author": "init",
+    "created_at": "2026-06-04 20:31:30"
+  },
+  {
+    "version": "v20260604_01",
+    "type": "agents",
+    "status": "current",
+    "priority": 15,
+    "author": "priority_15",
+    "created_at": "2026-06-04 20:31:30",
+    "restored_at": "2026-06-04T20:32:36.031706"
+  },
+  {
+    "version": "v20260604_03",
+    "type": "agents",
+    "status": "current",
+    "priority": 10,
+    "author": "clean_init",
+    "created_at": "2026-06-04 20:31:42"
+  },
+  {
+    "version": "v20260604_05",
+    "type": "agents",
+    "status": "current",
+    "priority": 15,
+    "author": "priority_15",
+    "created_at": "2026-06-04 20:31:42"
+  },
+  {
+    "version": "v20260604_2032",
+    "type": "agents",
+    "status": "archived",
+    "priority": 20,
+    "author": "priority_20",
+    "created_at": "2026-06-04 20:32:36"
+  },
+  {
+    "version": "v20260604_08",
+    "type": "agents",
+    "status": "current",
+    "priority": 20,
+    "author": "priority_20",
+    "created_at": "2026-06-04 20:32:36"
+  },
+  {
+    "version": "v20260604_2033",
+    "type": "agents",
+    "status": "current",
+    "priority": 10,
+    "author": "rollback_from_v20260604_01",
+    "created_at": "2026-06-04 20:32:36"
+  }
+]

@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# Meitu Sticker v3.1
+# Meitu Sticker v3.2
 TARGET_X=2105;TARGET_Y=620
 import ctypes,time,subprocess,os,sys,re,json
 from ctypes import wintypes
@@ -83,6 +83,7 @@ def kd(k):u.keybd_event(k,0,0,0)
 def ku(k):u.keybd_event(k,0,2,0)
 def key(c,vk):kd(c);time.sleep(0.02);kd(vk);time.sleep(0.01);ku(vk);time.sleep(0.01);ku(c);time.sleep(DS)
 def cs():key(0x11,0x53)
+def kw():key(0x11,0x57)
 def ca():key(0x11,0x41)
 def paste(t):
     subprocess.run(["powershell","-Command","Set-Clipboard -Value '"+t+"'"],capture_output=True,timeout=5)
@@ -96,20 +97,33 @@ from PIL import Image as _I
 import numpy as _N
 ALPHA_THRESHOLD=20
 
-def get_off(p):
+def get_off(p, tx=None, ty=None):
+    if tx is None: tx = TARGET_X
+    if ty is None: ty = TARGET_Y
     try:
-        img=_I.open(p).convert("RGBA");a=_N.array(img);h=a.shape[0]
+        img=_I.open(p).convert("RGBA");a=_N.array(img);h=a.shape[0];w=a.shape[1]
         alpha=a[:,:,3].astype(_N.float64)
         mask=alpha>=ALPHA_THRESHOLD
-        if not mask.any():return 0,0
+        if not mask.any():return 0,0,h
         ys,xs=_N.where(mask)
         weights=_N.where(mask,alpha,0.0)
-        y_min=int(ys.min())
-        # 工业版透明图中轴线：Alpha>=20 的透明度加权重心，避免不规则透明图被左右边界拉偏
+        # 过滤噪声：找第一个有50个以上非透明像素的行作为真正顶部
+        y_min = int(ys.min())
+        for y in range(y_min, min(y_min+200, h)):
+            if (alpha[y] >= 20).sum() >= 50:
+                y_min = y
+                break
         cx=float((_N.indices(alpha.shape)[1]*weights).sum()/weights.sum())
-        s=360.0/h;dy=int(round(TARGET_Y-y_min*s-590));dx=int(round(TARGET_X-cx*s-1921))
-        return dx,dy
-    except:return 0,0
+        s=360.0/h;dx=int(round(tx-cx*s-1921))
+        if h >= 5000:
+            # 3412x5120: 最高像素点对齐屏幕 y=630
+            # 590 + y_min*s + dy = 630 → dy = 40 - y_min*s
+            dy = int(round(40 - y_min * s))
+        else:
+            # 4096x4096: 原公式不变
+            dy=int(round(ty-y_min*s-590))
+        return dx,dy,h
+    except:return 0,0,0
 
 def api_open(fp):
     dlg=find_dlg()
@@ -147,11 +161,13 @@ def save_to(df):
     ck("save_qual",d=DL);ca();kd(0x2E);time.sleep(DS);ku(0x2E);time.sleep(DS)
     paste("100");time.sleep(DL)
     ck("save_btn",d=DM)
-    for i in range(20):
+    for i in range(120):
         if os.path.exists(of) and os.path.getsize(of)>50*1024:
             print("  [OK] %dKB"%(os.path.getsize(of)//1024));return True
-        time.sleep(0.25)
-    return False
+        if i>0 and i%20==0:
+            print(f"{i*0.5:.0f}s",end=" ",flush=True)
+        time.sleep(0.5)
+    print("  [FAIL] Timeout");return False
 
 def load_t():
     try:
@@ -187,13 +203,32 @@ def main():
         if not pngs:print("\n[SKIP] %s"%dn);continue
         sp=os.path.join(dp,pngs[0])
         print("\n--- %s (%d/%d) ---"%(dn,i+1,len(up)))
-        dx,dy=get_off(sp);print("  Offset: move(%+d,%+d)"%(dx,dy))
+        # 先快速读高度确定目标参数
+        _h_tmp = _I.open(sp).size[1]
+        tx_target = TARGET_X
+        ty_target = TARGET_Y
+        if _h_tmp >= 5000:  # 3412x5120
+            tx_target = 2055
+            ty_target = 680
+        dx,dy,h=get_off(sp, tx_target, ty_target);print("  Offset: move(%+d,%+d) h=%d TARGET=(%d,%d)"%(dx,dy,h,tx_target,ty_target))
+        # 不同分辨率素材的旋转手柄 Y 偏移
+        rotate_y_off = 0
+        if h >= 5000:
+            rotate_y_off = -24
         if i==0:
             subprocess.run(["taskkill","/F","/IM","XiuXiu.exe"],capture_output=True,timeout=5);time.sleep(0.5)
             subprocess.Popen([MEITU_EXE,TORSO_PATH]);time.sleep(4)
             hwnd=fm()
             if not hwnd:print("[FAIL] No meitu");continue
             u.SetWindowPos(hwnd,0,1280,0,1280,u.GetSystemMetrics(1),0x0040);time.sleep(0.3)
+            ff(hwnd)
+            # 关掉当前图片再重新打开（让美图重新加载，避免缩放问题）
+            kw();time.sleep(0.5)
+            ds_btn=calc("dont_save")
+            click(ds_btn[0],ds_btn[1],DM);time.sleep(0.5)
+            subprocess.Popen([MEITU_EXE,TORSO_PATH]);time.sleep(3)
+            hwnd=fm()
+            if hwnd:u.SetWindowPos(hwnd,0,1280,0,1280,u.GetSystemMetrics(1),0x0040);time.sleep(0.3)
             ff(hwnd)
             ck("AI_tools",d=DM);time.sleep(1.0);ck("AI_sticker",d=DM);time.sleep(1.0);ck("add_image",d=DM)
             for _ in range(30):
@@ -208,7 +243,7 @@ def main():
             print("  [OK] Loaded")
             ff(hwnd);ck("sel_sticker",d=DM)
             r_btn=calc("rotate_btn");r_drop=calc("rotate_drop")
-            mdown(r_btn[0],r_btn[1]);mmove(r_drop[0],r_drop[1]);mup()
+            mdown(r_btn[0],r_btn[1]+rotate_y_off);mmove(r_drop[0],r_drop[1]+rotate_y_off);mup()
             sx,sy=calc("sel_sticker");ck("sel_sticker",d=DM);tx,ty=sx+dx,sy+dy
             mdown(sx,sy);mmove(tx,ty);mup();time.sleep(0.2);click(tx,ty,DM)
             print("  [OK] ("+str(tx)+","+str(ty)+")")
@@ -216,6 +251,10 @@ def main():
             if save_to(dp):ok+=1;lp=(tx,ty);mark(dn,lp)
         else:
             if hwnd and lp:
+                hwnd = fm()
+                if not hwnd:
+                    print("  [FAIL] Meitu lost, skip", flush=True)
+                    continue
                 ff(hwnd)
                 # 删除旧贴图
                 lp_btn=calc("sel_sticker");click(lp_btn[0],lp_btn[1],DM);delsel()
@@ -234,7 +273,7 @@ def main():
                 # 选中新贴图+旋转
                 ck("sel_sticker",d=DM)
                 rb=calc("rotate_btn");rd=calc("rotate_drop")
-                mdown(rb[0],rb[1]);mmove(rd[0],rd[1]);mup()
+                mdown(rb[0],rb[1]+rotate_y_off);mmove(rd[0],rd[1]+rotate_y_off);mup()
                 sx,sy=calc("sel_sticker");ck("sel_sticker",d=DM);tx,ty=sx+dx,sy+dy;mdown(sx,sy);mmove(tx,ty);mup();time.sleep(0.2);click(tx,ty,DM)
                 print("  [OK] ("+str(tx)+","+str(ty)+")")
                 ck("mix_norm",d=DS);ck("mix_sel",d=DS);ck("mix_cfm",d=DS)

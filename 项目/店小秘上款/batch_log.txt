@@ -1,0 +1,123 @@
+[run_batch_v3] ✅ 已替换 do_doubao_send → v3 工业版
+
+要跑的 SKU: ['DS0079', 'DS0081', 'DS0082', 'DS0083', 'DS0084', 'DS0085', 'DS0086', 'DS0087', 'DS0088', 'DS0089', 'DS0090', 'DS0091', 'DS0092', 'DS0093', 'DS0094', 'DS0095', 'DS0096', 'DS0097', 'DS0098', 'DS0099', 'DS0100', 'DS0101', 'DS0102', 'DS0103', 'DS0104', 'DS0105', 'DS0106', 'DS0107', 'DS0110', 'DS0111']
+共 30 个
+✅ State 已重置，共 30 个 SKU
+✅ 已连接 CDP，共 4 个页面
+✅ 找到豆包页: https://www.doubao.com/chat/38429341269695490
+
+==================================================
+[1/30] === DS0079 ===
+==================================================
+
+=== DS0079 ===
+  reference
+  title_fill
+  CN filled (94 chars used)
+  EN filled (194 chars used)
+  color
+  Colors: ['白色']
+  color section error: Locator.uncheck: Clicking the checkbox did not change its state
+Call log:
+  - waiting for locator("[class*=form-card]").nth(20).locator("text=颜色").first.locator("xpath=ancestor::*[contains(@class,'ant-form-item')]").first.locator("input[type=checkbox]").nth(22)
+    - locator resolved to <input checked value="3002" type="checkbox" data-v-de1dc4de="" class="checkbox-input checkbox-span checked"/>
+  - attempting click action
+    - waiting for element to be visible, enabled and stable
+    - element is visible, enabled and stable
+    - scrolling into view if needed
+    - done scrolling
+    - performing click action
+    - click action done
+    - waiting for scheduled navigations to finish
+    - navigations have finished
+
+  images
+  SKC rows: ['白色', '黑色']
+  Row 0 (白色): OK (白正2_副本.jpg)
+  Row 1 (黑色): no images, skipping
+  category
+  Tree: []
+❌ DS0079 失败: Locator.count: Target page, context or browser has been closed
+
+==================================================
+[2/30] === DS0081 ===
+==================================================
+
+=== DS0081 ===
+  reference
+  images
+  SKC rows: ['白色', '黑色']
+  [FAIL] Row 0: upload failed, will refresh page
+❌ DS0081 失败: Page.evaluate: Target page, context or browser has been closed
+
+==================================================
+[3/30] === DS0082 ===
+==================================================
+
+=== DS0082 ===
+  doubao_send
+  [doubao_v3] Upload area cleared for DS0082
+❌ DS0082 失败: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("button:has-text(\"上传\"), .upload-btn, .btn-upload").first
+
+
+==================================================
+[4/30] === DS0083 ===
+==================================================
+
+=== DS0083 ===
+  [WARN] quoteEdit page not found, re-do reference from scratch
+  reference
+✅ DS0083 完成
+
+==================================================
+[5/30] === DS0084 ===
+==================================================
+
+=== DS0084 ===
+  title_fill
+  CN filled (95 chars used)
+  EN filled (216 chars used)
+  color
+  Colors: ['白色']
+  images
+  SKC rows: ['白色']
+  Row 0 (白色): OK (白正2_副本.jpg)
+  category
+  Tree: ['所有分类', '未分类', '2026', '6月', '05', '08', '10', '模板图片']
+  skc_code
+  [WARN] SKC modal not found via selectors, trying JS fallback...
+❌ DS0084 失败: Page.evaluate: Target page, context or browser has been closed
+
+==================================================
+[6/30] === DS0085 ===
+==================================================
+
+=== DS0085 ===
+  doubao_send
+  [doubao_v3] Upload area cleared for DS0085
+❌ DS0085 失败: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("button:has-text(\"上传\"), .upload-btn, .btn-upload").first
+
+
+==================================================
+[7/30] === DS0086 ===
+==================================================
+
+=== DS0086 ===
+  doubao_send
+  [doubao_v3] Upload area cleared for DS0086
+❌ DS0086 失败: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("button:has-text(\"上传\"), .upload-btn, .btn-upload").first
+
+
+==================================================
+[8/30] === DS0087 ===
+==================================================
+
+=== DS0087 ===
+  doubao_send
+  [doubao_v3] Upload area cleared for DS0087

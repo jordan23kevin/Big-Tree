@@ -1,0 +1,379 @@
+跳过（无T恤图）: DS0108, DS0109
+==================================================
+批量上款：DS0064 ~ DS0111（有效 46 个）
+==================================================
+
+──────────────────────────────────────────────────
+>>> [1/46] DS0064
+
+=== DS0064 ===
+  [WARN] quoteEdit page not found, re-do reference from scratch
+  reference
+=== DS0064 Done ===
+[OK] DS0064 ✅
+
+──────────────────────────────────────────────────
+>>> [2/46] DS0065
+
+=== DS0065 ===
+  [WARN] quoteEdit page not found, re-do reference from scratch
+  reference
+=== DS0065 Done ===
+[OK] DS0065 ✅
+
+──────────────────────────────────────────────────
+>>> [3/46] DS0066
+
+=== DS0066 ===
+  [WARN] quoteEdit page not found, re-do reference from scratch
+  reference
+  publish
+  [OK] DS0066 已发布
+=== DS0066 Done ===
+[OK] DS0066 ✅
+
+──────────────────────────────────────────────────
+>>> [4/46] DS0067
+
+=== DS0067 ===
+  doubao_send
+  [doubao] Upload still in progress after 25s, continuing...
+  [doubao] Sent for DS0067
+  reference
+  title_extract
+  title_fill
+  CN filled (92 chars used)
+  EN filled (201 chars used)
+  color
+  Colors: ['白色']
+    ✗ 取消 黑色
+  images
+  SKC rows: ['白色']
+  Row 0 (白色): OK (白正2_副本.jpg)
+  category
+  Tree: ['所有分类', '未分类', '2026', '6月', '05', '08', '10', '6月', '模板图片']
+  skc_code
+  SKC modal handled: filled DS0067 (all visible inputs)
+  pre_publish
+  Pre-publish check done
+  publish
+  [OK] DS0067 已发布
+=== DS0067 Done ===
+[OK] DS0067 ✅
+
+──────────────────────────────────────────────────
+>>> [5/46] DS0068
+
+=== DS0068 ===
+  doubao_send
+  [doubao] Upload still in progress after 25s, continuing...
+  [doubao] Sent for DS0068
+  reference
+  title_extract
+  title_fill
+  CN filled (97 chars used)
+  EN filled (202 chars used)
+  color
+  Colors: ['白色']
+    ✗ 取消 黑色
+  images
+  SKC rows: ['白色']
+  Row 0 (白色): OK (白正2_副本.jpg)
+  category
+  Tree: ['所有分类', '未分类', '2026', '6月', '05', '08', '10', '6月', '模板图片']
+  skc_code
+  SKC modal handled: filled DS0068 (all visible inputs)
+  pre_publish
+  Pre-publish check done
+  publish
+  [OK] DS0068 已发布
+=== DS0068 Done ===
+[OK] DS0068 ✅
+
+──────────────────────────────────────────────────
+>>> [6/46] DS0069
+
+=== DS0069 ===
+  doubao_send
+  [doubao] Upload still in progress after 25s, continuing...
+  [doubao] Sent for DS0069
+  reference
+  title_extract
+  title_fill
+  CN filled (87 chars used)
+  EN filled (190 chars used)
+  color
+  Colors: ['白色']
+    ✗ 取消 黑色
+  images
+  SKC rows: ['白色']
+  Row 0 (白色): OK (白正2_副本.jpg)
+  category
+  Tree: ['所有分类', '未分类', '2026', '6月', '05', '08', '10', '6月', '模板图片']
+  skc_code
+  SKC modal handled: filled DS0069 (all visible inputs)
+  pre_publish
+  Pre-publish check done
+  publish
+  [OK] DS0069 已发布
+=== DS0069 Done ===
+[OK] DS0069 ✅
+
+──────────────────────────────────────────────────
+>>> [7/46] DS0070
+
+=== DS0070 ===
+  doubao_send
+  [doubao] Upload still in progress after 25s, continuing...
+  [doubao] Sent for DS0070
+  reference
+  title_extract
+  title_fill
+  CN filled (95 chars used)
+  EN filled (207 chars used)
+  color
+  Colors: ['白色']
+    ✗ 取消 黑色
+  images
+  SKC rows: ['白色']
+  Row 0 (白色): OK (白正2_副本.jpg)
+  category
+  Tree: ['所有分类', '未分类', '2026', '6月', '05', '08', '10', '6月', '模板图片']
+  skc_code
+  SKC modal handled: filled DS0070 (all visible inputs)
+  pre_publish
+  Pre-publish check done
+  publish
+  [OK] DS0070 已发布
+=== DS0070 Done ===
+[OK] DS0070 ✅
+
+──────────────────────────────────────────────────
+>>> [8/46] DS0071
+
+=== DS0071 ===
+  doubao_send
+  [doubao] Upload still in progress after 25s, continuing...
+  [doubao] Sent for DS0071
+  reference
+  title_extract
+  title_fill
+  CN filled (90 chars used)
+  EN filled (212 chars used)
+  color
+  Colors: ['白色']
+    ✗ 取消 黑色
+  images
+  SKC rows: ['白色']
+  Row 0 (白色): OK (白正2_副本.jpg)
+  category
+  Tree: ['所有分类', '未分类', '2026', '6月', '05', '08', '10', '6月', '模板图片']
+  skc_code
+  SKC modal handled: filled DS0071 (all visible inputs)
+  pre_publish
+  Pre-publish check done
+  publish
+  [OK] DS0071 已发布
+=== DS0071 Done ===
+[OK] DS0071 ✅
+
+──────────────────────────────────────────────────
+>>> [9/46] DS0072
+
+=== DS0072 ===
+  doubao_send
+  [doubao] Upload still in progress after 25s, continuing...
+  [doubao] Sent for DS0072
+  reference
+  title_extract
+  title_fill
+  CN filled (110 chars used)
+  EN filled (205 chars used)
+  color
+  Colors: ['白色']
+    ✗ 取消 黑色
+  images
+  SKC rows: ['白色']
+  Row 0 (白色): OK (白正2_副本.jpg)
+  category
+  Tree: ['所有分类', '未分类', '2026', '6月', '05', '08', '10', '6月', '模板图片']
+  skc_code
+  SKC modal handled: filled DS0072 (all visible inputs)
+  pre_publish
+  Pre-publish check done
+  publish
+  [OK] DS0072 已发布
+=== DS0072 Done ===
+[OK] DS0072 ✅
+
+──────────────────────────────────────────────────
+>>> [10/46] DS0073
+
+=== DS0073 ===
+  doubao_send
+  [doubao] Upload still in progress after 25s, continuing...
+  [doubao] Sent for DS0073
+  reference
+  title_extract
+  title_fill
+  CN filled (114 chars used)
+  EN filled (212 chars used)
+  color
+  Colors: ['白色']
+    ✗ 取消 黑色
+  images
+  SKC rows: ['白色']
+  Row 0 (白色): OK (白正2_副本.jpg)
+  category
+  Tree: ['所有分类', '未分类', '2026', '6月', '05', '08', '10', '6月', '模板图片']
+  skc_code
+  SKC modal handled: filled DS0073 (all visible inputs)
+  pre_publish
+  Pre-publish check done
+  publish
+  [OK] DS0073 已发布
+=== DS0073 Done ===
+[OK] DS0073 ✅
+
+──────────────────────────────────────────────────
+>>> [11/46] DS0074
+
+=== DS0074 ===
+  doubao_send
+  [doubao] Upload still in progress after 25s, continuing...
+  [doubao] Sent for DS0074
+  reference
+  title_extract
+  title_fill
+  CN filled (85 chars used)
+  EN filled (197 chars used)
+  color
+  Colors: ['白色']
+    ✗ 取消 黑色
+  images
+  SKC rows: ['白色']
+  Row 0 (白色): OK (白正2_副本.jpg)
+  category
+  Tree: ['所有分类', '未分类', '2026', '6月', '05', '08', '10', '6月', '模板图片']
+  skc_code
+  SKC modal handled: filled DS0074 (all visible inputs)
+  pre_publish
+  Pre-publish check done
+  publish
+  [OK] DS0074 已发布
+=== DS0074 Done ===
+[OK] DS0074 ✅
+
+──────────────────────────────────────────────────
+>>> [12/46] DS0075
+
+=== DS0075 ===
+  doubao_send
+  [doubao] Upload still in progress after 25s, continuing...
+  [doubao] Sent for DS0075
+  reference
+  title_extract
+  title_fill
+  CN filled (105 chars used)
+  EN filled (223 chars used)
+  color
+  Colors: ['白色']
+    ✗ 取消 黑色
+  images
+  SKC rows: ['白色']
+  Row 0 (白色): OK (白正2_副本.jpg)
+  category
+  Tree: ['所有分类', '未分类', '2026', '6月', '05', '08', '10', '6月', '模板图片']
+  skc_code
+  SKC modal handled: filled DS0075 (all visible inputs)
+  pre_publish
+  Pre-publish check done
+  publish
+  [OK] DS0075 已发布
+=== DS0075 Done ===
+[OK] DS0075 ✅
+
+──────────────────────────────────────────────────
+>>> [13/46] DS0076
+
+=== DS0076 ===
+  doubao_send
+  [doubao] Upload still in progress after 25s, continuing...
+  [doubao] Sent for DS0076
+  reference
+  title_extract
+  title_fill
+  CN filled (103 chars used)
+  EN filled (203 chars used)
+  color
+  Colors: ['白色']
+    ✗ 取消 黑色
+  images
+  SKC rows: ['白色']
+  Row 0 (白色): OK (白正2_副本.jpg)
+  category
+  Tree: ['所有分类', '未分类', '2026', '6月', '05', '08', '10', '6月', '模板图片']
+  skc_code
+  SKC modal handled: filled DS0076 (all visible inputs)
+  pre_publish
+  Pre-publish check done
+  publish
+  [OK] DS0076 已发布
+=== DS0076 Done ===
+[OK] DS0076 ✅
+
+──────────────────────────────────────────────────
+>>> [14/46] DS0077
+
+=== DS0077 ===
+  doubao_send
+  [doubao] Upload still in progress after 25s, continuing...
+  [doubao] Sent for DS0077
+  reference
+  title_extract
+  title_fill
+  CN filled (86 chars used)
+  EN filled (195 chars used)
+  color
+  Colors: ['白色']
+    ✗ 取消 黑色
+  images
+  SKC rows: ['白色']
+  Row 0 (白色): OK (白正2_副本.jpg)
+  category
+  Tree: ['所有分类', '未分类', '2026', '6月', '05', '08', '10', '6月', '模板图片']
+  skc_code
+  SKC modal handled: filled DS0077 (all visible inputs)
+  pre_publish
+  Pre-publish check done
+  publish
+  [OK] DS0077 已发布
+=== DS0077 Done ===
+[OK] DS0077 ✅
+
+──────────────────────────────────────────────────
+>>> [15/46] DS0078
+
+=== DS0078 ===
+  doubao_send
+  [doubao] Upload still in progress after 25s, continuing...
+  [doubao] Sent for DS0078
+  reference
+  title_extract
+  title_fill
+  CN filled (90 chars used)
+  EN filled (201 chars used)
+  color
+  Colors: ['白色']
+    ✗ 取消 黑色
+  images
+  SKC rows: ['白色']
+  [FAIL] Row 0: upload count mismatch, will refresh page
+  category
+  Error: Page.evaluate: Execution context was destroyed, most likely because of a navigation
+[FAIL] DS0078 ❌
+遇到问题，停止批量！
+
+==================================================
+批量完成：成功 14，失败 1
+==================================================

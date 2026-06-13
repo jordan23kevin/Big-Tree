@@ -1,27 +1,33 @@
 """
-核价独立脚本 — Hermes 版 v4 完整闭环
-
+核价独立脚本 — Hermes 版 v4.1
 工业级可视判断：DOM存在 != 抽屉真实打开。
 完整闭环：全选 → 批量查看 → 核价/填价 → 全部提交→确认 → 验证 → 下一页循环。
 
 用法: cd E:\Hermes\项目\核价 && python3 hengjia.py
 前置: Edge CDP 9222 已开，已登录 Temu 商家中心
+
+v4.1 (2026-06-13):
+  - 新增 --no-submit 安全模式（不提交、不关抽屉、不翻页）
+  - 修复价格表 17站（以 价格表.md 为准）
+  - 验证失败页可单独重跑（run_page.py）
 """
 
 import asyncio
 import json
 import os
+import sys
 import time
 from playwright.async_api import async_playwright
 from pathlib import Path
 
-# ===== 3.0 价格表（18个EU站点）=====
+# ===== 价格表（以 E:\Hermes\项目\核价\价格表.md 为准）=====
 PRICE_MAP = {
-    "波兰站": 55, "匈牙利站": 61, "立陶宛站": 61, "丹麦站": 84,
-    "奥地利站": 73, "斯洛伐克站": 73, "德国站": 72, "捷克站": 72,
-    "意大利站": 88, "西班牙站": 88, "葡萄牙站": 86, "斯洛文尼亚站": 84,
-    "法国站": 81, "比利时站": 78, "荷兰站": 74, "罗马尼亚站": 92,
-    "芬兰站": 132, "瑞典站": 115,
+    "波兰站": 55, "匈牙利站": 61, "立陶宛站": 61,
+    "斯洛伐克站": 65, "奥地利站": 65,
+    "德国站": 73, "捷克站": 74,
+    "荷兰站": 77, "西班牙站": 89, "比利时站": 90, "法国站": 90,
+    "丹麦站": 95, "斯洛文尼亚站": 95, "葡萄牙站": 98,
+    "罗马尼亚站": 108, "瑞典站": 147, "芬兰站": 176,
 }
 
 CDP_URL = "http://127.0.0.1:9222"
@@ -604,9 +610,10 @@ class HengjiaEngine:
             json.dump({"checked_skus": self.checked_skus, "priced_skus": self.priced_skus}, f, ensure_ascii=False, indent=2)
 
 
-async def main():
+async def main(no_submit=False):
+    mode = "仅核价检查，不提交" if no_submit else "完整自动闭环"
     print("=" * 50)
-    print("Hermes 核价引擎 v4.0 — 完整自动闭环")
+    print(f"Hermes 核价引擎 v4.0 — {mode}")
     print("=" * 50)
 
     async with async_playwright() as p:
@@ -657,6 +664,9 @@ async def main():
             print(f"[全选] {sel_r}")
 
             if sel_r.get("disabled") is True:
+                if no_submit:
+                    print(f"\n🛑 --no-submit：本页已全部核过价（批量查看按钮禁用），停在当前页")
+                    break
                 # Check if there's a next page
                 has_next = await engine._eval(r"""
   const next = [...document.querySelectorAll('li')]
@@ -682,6 +692,9 @@ async def main():
                 return
             if len(engine.checked_skus) == 0:
                 print("本页没有低于核价的项目")
+                if no_submit:
+                    print("\n🛑 --no-submit 模式：本页没有需要核价的项目，已停止供爸爸检查")
+                    break
                 # Still need to verify
                 ok = await engine.verify_page()
                 if not ok:
@@ -708,7 +721,15 @@ async def main():
                 print("填价失败，终止")
                 return
 
-            # ---- 提交 ----
+            # ---- 提交（no_submit 模式：核价填价完就停，爸爸检查）----
+            if no_submit:
+                print("\n🛑 --no-submit 模式：第 1 页核价填价完成，已停在提交前供爸爸检查")
+                print("   ⚠️ 抽屉保持打开，爸爸直接在抽屉里检查价格")
+                engine._save_state()
+                print("\n✅ 核价完成（未提交、未关抽屉），爸爸可以检查价格了")
+                print("   检查完如果没问题，告诉我继续或提交")
+                break
+
             ok = await engine.submit_all()
             if not ok:
                 print("提交失败，终止")
@@ -737,4 +758,5 @@ async def main():
         print(f"\n共处理 {page_number} 页")
 
 if __name__ == "__main__":
-    asyncio.run(main())
+    no_submit = "--no-submit" in sys.argv
+    asyncio.run(main(no_submit=no_submit))

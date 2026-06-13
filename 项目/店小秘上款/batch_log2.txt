@@ -1,0 +1,121 @@
+[v3 patched]
+待跑 SKU: ['DS0081', 'DS0082', 'DS0083', 'DS0084', 'DS0085', 'DS0086', 'DS0087', 'DS0088', 'DS0089', 'DS0090', 'DS0091', 'DS0092', 'DS0093', 'DS0094', 'DS0095', 'DS0096', 'DS0097', 'DS0098', 'DS0099', 'DS0100', 'DS0101', 'DS0102', 'DS0103', 'DS0104', 'DS0105', 'DS0106', 'DS0107', 'DS0110', 'DS0111']
+共 29 个
+CDP 已连接，2 个页面
+豆包页: https://www.doubao.com/chat/38429341269695490
+
+========================================
+[1/29] DS0081
+========================================
+
+=== DS0081 ===
+  doubao_send
+  [doubao_v3] Upload area cleared for DS0081
+❌ DS0081 失败: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("button:has-text(\"上传\"), .upload-btn, .btn-upload").first
+
+
+========================================
+[2/29] DS0082
+========================================
+
+=== DS0082 ===
+  doubao_send
+  [doubao_v3] Upload area cleared for DS0082
+❌ DS0082 失败: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("button:has-text(\"上传\"), .upload-btn, .btn-upload").first
+
+
+========================================
+[3/29] DS0083
+========================================
+
+=== DS0083 ===
+  doubao_send
+  [doubao_v3] Upload area cleared for DS0083
+❌ DS0083 失败: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("button:has-text(\"上传\"), .upload-btn, .btn-upload").first
+
+
+========================================
+[4/29] DS0084
+========================================
+
+=== DS0084 ===
+  doubao_send
+  [doubao_v3] Upload area cleared for DS0084
+❌ DS0084 失败: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("button:has-text(\"上传\"), .upload-btn, .btn-upload").first
+
+
+========================================
+[5/29] DS0085
+========================================
+
+=== DS0085 ===
+  doubao_send
+  [doubao_v3] Upload area cleared for DS0085
+❌ DS0085 失败: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("button:has-text(\"上传\"), .upload-btn, .btn-upload").first
+
+
+========================================
+[6/29] DS0086
+========================================
+
+=== DS0086 ===
+  doubao_send
+  [doubao_v3] Upload area cleared for DS0086
+❌ DS0086 失败: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("button:has-text(\"上传\"), .upload-btn, .btn-upload").first
+
+
+========================================
+[7/29] DS0087
+========================================
+
+=== DS0087 ===
+  doubao_send
+  [doubao_v3] Upload area cleared for DS0087
+❌ DS0087 失败: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("button:has-text(\"上传\"), .upload-btn, .btn-upload").first
+
+
+========================================
+[8/29] DS0088
+========================================
+
+=== DS0088 ===
+  doubao_send
+  [doubao_v3] Upload area cleared for DS0088
+❌ DS0088 失败: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("button:has-text(\"上传\"), .upload-btn, .btn-upload").first
+
+
+========================================
+[9/29] DS0089
+========================================
+
+=== DS0089 ===
+  doubao_send
+  [doubao_v3] Upload area cleared for DS0089
+❌ DS0089 失败: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("button:has-text(\"上传\"), .upload-btn, .btn-upload").first
+
+
+========================================
+[10/29] DS0090
+========================================
+
+=== DS0090 ===
+  doubao_send
+  [doubao_v3] Upload area cleared for DS0090

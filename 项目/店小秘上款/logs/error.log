@@ -1,0 +1,1593 @@
+2026-06-04 23:54:47,411 [ERROR] Reference failed
+2026-06-04 23:55:11,782 [ERROR] Reference failed
+2026-06-05 01:34:25,561 [ERROR] Reference failed
+2026-06-05 02:12:42,882 [ERROR] Reference failed
+2026-06-05 02:18:16,920 [ERROR] process_sku error: Locator.fill: Target page, context or browser has been closed
+Call log:
+  - waiting for locator(".ant-modal").first.locator("input").last
+    - locator resolved to <input value="" type="text" name="skuPrefix" placeholder="编码前缀" class="ant-input css-1oz1bg8 w-200"/>
+    - fill("DS0013")
+  - attempting fill action
+    - waiting for element to be visible, enabled and editable
+
+2026-06-05 02:18:18,203 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:18:19,479 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:18:20,752 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:18:22,038 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:18:23,314 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:18:24,596 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:18:25,869 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:18:27,151 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:18:28,436 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:18:29,744 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:18:31,017 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:18:32,296 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:18:33,591 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:18:34,882 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:18:36,157 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:18:37,453 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:18:38,754 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:18:40,020 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:18:41,332 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:18:42,620 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:26:34,703 [ERROR] Reference failed
+2026-06-05 02:26:36,029 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:26:37,326 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:26:38,587 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:26:39,842 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:26:41,200 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:26:42,520 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:26:43,899 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:26:45,237 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:26:46,510 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:26:47,761 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:26:49,015 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:26:50,288 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:26:51,541 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:26:52,808 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:26:54,063 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:26:55,348 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:26:56,618 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:26:57,872 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:26:59,128 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:27:00,384 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:27:01,634 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:27:02,888 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:29:23,042 [ERROR] Reference failed
+2026-06-05 02:30:41,003 [ERROR] process_sku error: Locator.count: Target page, context or browser has been closed
+2026-06-05 02:30:42,269 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:30:43,526 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:30:44,791 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:30:46,050 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:30:47,317 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:30:48,576 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:30:49,848 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:30:51,102 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:30:52,394 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:30:53,644 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:30:54,903 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:30:56,180 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:30:57,449 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:30:58,724 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:30:59,981 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:31:01,233 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:31:02,486 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:31:03,741 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:31:04,995 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:31:06,250 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:31:07,520 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:36:13,584 [ERROR] Reference failed
+2026-06-05 02:36:58,334 [ERROR] process_sku error: Locator.click: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("input[class*=skuAttrCode]").first
+
+2026-06-05 02:36:59,653 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:01,051 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:02,355 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:03,658 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:04,945 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:06,241 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:07,570 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:08,847 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:09,109 [ERROR] process_sku error: Timeout 20000ms exceeded while waiting for event "filechooser"
+=========================== logs ===========================
+waiting for event "filechooser"
+============================================================
+2026-06-05 02:37:10,186 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:10,447 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:11,528 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:11,746 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:12,821 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:13,024 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:14,109 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:14,304 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:15,383 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:15,582 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:16,686 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:16,887 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:17,968 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:18,168 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:19,255 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:19,455 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:20,547 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:20,761 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:21,854 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:22,060 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:23,340 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:24,617 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:25,940 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:27,243 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:28,535 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:29,840 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:31,144 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:32,430 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:35,917 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:37,224 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:38,511 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:39,782 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:48,524 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:49,820 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:51,098 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:52,384 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:53,660 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:54,926 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:56,185 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:57,448 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:37:58,739 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:38:00,016 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:38:01,290 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:38:02,583 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:38:03,857 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:38:05,104 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:38:06,358 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:38:07,621 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:38:08,910 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:38:10,176 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:38:11,427 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:38:12,687 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:38:13,960 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:38:15,229 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:38:16,483 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:41:53,257 [ERROR] process_sku error: Page.evaluate: Target page, context or browser has been closed
+2026-06-05 02:41:54,513 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 02:41:55,771 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:33:39,228 [ERROR] process_sku error: Page.bring_to_front: Target page, context or browser has been closed
+2026-06-05 14:33:40,574 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:33:41,884 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:33:43,317 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:33:44,605 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:33:45,882 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:33:47,153 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:33:48,421 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:33:49,684 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:33:50,950 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:33:52,226 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:33:53,503 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:33:54,772 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:33:56,034 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:33:57,301 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:33:58,565 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:33:59,837 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:34:01,124 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:34:02,465 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:34:03,733 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:34:05,007 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:34:06,278 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:34:07,551 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:40:04,793 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:40:06,118 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:40:07,458 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:40:08,771 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:40:10,079 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:40:11,375 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:40:12,688 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:40:14,002 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:40:15,312 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:40:16,639 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:40:17,947 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:40:19,240 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:40:20,539 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:40:21,848 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:40:23,136 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:40:24,432 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:40:25,733 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:40:27,028 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:40:28,320 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:40:29,607 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:40:30,903 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:40:32,210 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:40:33,504 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:40:34,789 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:42:07,108 [ERROR] process_sku error: Timeout 20000ms exceeded while waiting for event "filechooser"
+=========================== logs ===========================
+waiting for event "filechooser"
+============================================================
+2026-06-05 14:43:27,043 [ERROR] process_sku error: Page.bring_to_front: Target page, context or browser has been closed
+2026-06-05 14:44:13,895 [ERROR] Reference failed
+2026-06-05 14:44:16,080 [ERROR] process_sku error: Locator.bounding_box: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("input").nth(22)
+
+2026-06-05 14:44:19,502 [ERROR] process_sku error: Page.bring_to_front: Connection closed while reading from the driver
+2026-06-05 14:44:28,597 [ERROR] process_sku error: Locator.click: Target page, context or browser has been closed
+Call log:
+  - waiting for get_by_role("button", name="创建产品").first
+    - locator resolved to <button type="button" data-v-15f32440="" class="css-1oz1bg8 ant-btn ant-btn-primary">…</button>
+  - attempting click action
+    - waiting for element to be visible, enabled and stable
+
+2026-06-05 14:44:28,649 [ERROR] process_sku error: Locator.count: Target page, context or browser has been closed
+2026-06-05 14:44:36,717 [ERROR] process_sku error: Locator.count: Target page, context or browser has been closed
+2026-06-05 14:44:36,733 [ERROR] process_sku error: Locator.count: Target page, context or browser has been closed
+2026-06-05 14:44:38,005 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:44:38,056 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:44:39,292 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:44:39,342 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:44:40,571 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:44:40,627 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:44:41,876 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:44:41,929 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:44:43,150 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:44:43,197 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:44:44,436 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:44:44,486 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:44:45,717 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:44:45,763 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:44:46,988 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:44:47,036 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:44:48,272 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:44:48,315 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:44:49,545 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:44:49,595 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:44:50,816 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:44:50,868 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:44:52,103 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:44:52,148 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:44:53,371 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:44:53,422 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:44:54,646 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:44:54,697 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:44:55,928 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:44:55,983 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:44:57,215 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:44:57,260 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:44:58,490 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:44:58,541 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 14:45:00,817 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 15:10:40,776 [ERROR] Title extraction failed
+2026-06-05 15:10:57,646 [ERROR] Title extraction failed
+2026-06-05 15:30:59,109 [ERROR] process_sku error: Target page, context or browser has been closed
+=========================== logs ===========================
+waiting for event "filechooser"
+============================================================
+2026-06-05 15:31:19,541 [ERROR] Reference failed
+2026-06-05 15:31:21,997 [ERROR] Reference failed
+2026-06-05 15:31:57,596 [ERROR] process_sku error: Target page, context or browser has been closed
+=========================== logs ===========================
+waiting for event "filechooser"
+============================================================
+2026-06-05 15:32:45,201 [ERROR] process_sku error: Target page, context or browser has been closed
+=========================== logs ===========================
+waiting for event "filechooser"
+============================================================
+2026-06-05 15:33:11,647 [ERROR] process_sku error: Page.evaluate: Execution context was destroyed, most likely because of a navigation
+2026-06-05 15:33:26,475 [ERROR] process_sku error: Locator.count: Connection closed while reading from the driver
+2026-06-05 15:33:28,448 [ERROR] process_sku error: Locator.count: Target page, context or browser has been closed
+2026-06-05 15:33:33,841 [ERROR] Reference failed
+2026-06-05 15:33:36,663 [ERROR] Reference failed
+2026-06-05 15:33:41,279 [ERROR] Reference failed
+2026-06-05 15:33:42,444 [ERROR] process_sku error: Page.bring_to_front: Target page, context or browser has been closed
+2026-06-05 15:33:58,121 [ERROR] Reference failed
+2026-06-05 15:34:04,165 [ERROR] process_sku error: FileChooser.set_files: Target page, context or browser has been closed
+2026-06-05 15:34:05,002 [ERROR] process_sku error: Locator.count: Target page, context or browser has been closed
+2026-06-05 15:34:14,132 [ERROR] Reference failed
+2026-06-05 15:34:15,177 [ERROR] Reference failed
+2026-06-05 15:34:15,180 [ERROR] process_sku error: Browser.close: Connection closed while reading from the driver
+2026-06-05 15:34:25,939 [ERROR] process_sku error: Locator.count: Connection closed while reading from the driver
+2026-06-05 15:34:26,931 [ERROR] Reference failed
+2026-06-05 15:34:27,246 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 15:34:28,240 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 15:34:28,547 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 15:34:29,552 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 15:56:49,395 [ERROR] Reference failed
+2026-06-05 15:58:07,198 [ERROR] process_sku error: Timeout 20000ms exceeded while waiting for event "filechooser"
+=========================== logs ===========================
+waiting for event "filechooser"
+============================================================
+2026-06-05 15:58:17,651 [ERROR] Title extraction failed
+2026-06-05 16:01:04,373 [ERROR] Reference failed
+2026-06-05 16:01:53,699 [ERROR] Reference failed
+2026-06-05 16:02:10,297 [ERROR] process_sku error: Locator.count: Target page, context or browser has been closed
+2026-06-05 16:02:11,654 [ERROR] process_sku error: Page.evaluate: Connection closed while reading from the driver
+2026-06-05 16:02:15,101 [ERROR] process_sku error: Browser.close: Connection closed while reading from the driver
+2026-06-05 16:02:18,101 [ERROR] process_sku error: Page.bring_to_front: Connection closed while reading from the driver
+2026-06-05 16:02:19,457 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 16:02:19,895 [ERROR] process_sku error: Page.bring_to_front: Target page, context or browser has been closed
+2026-06-05 16:02:20,756 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 16:02:21,294 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 16:02:22,046 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 16:02:22,574 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 16:02:23,326 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 16:02:23,858 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 16:02:24,672 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 16:02:25,188 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 16:02:25,993 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 16:02:26,488 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 16:02:27,312 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 16:02:27,809 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 16:43:04,571 [ERROR] Title extraction failed
+2026-06-05 16:43:16,085 [ERROR] Title extraction failed
+2026-06-05 16:43:27,928 [ERROR] Title extraction failed
+2026-06-05 16:54:10,308 [ERROR] Title extraction failed
+2026-06-05 16:56:04,899 [ERROR] process_sku error: Locator.count: Target page, context or browser has been closed
+2026-06-05 16:56:23,826 [ERROR] Reference failed
+2026-06-05 16:56:48,362 [ERROR] Title extraction failed
+2026-06-05 16:56:58,828 [ERROR] Title extraction failed
+2026-06-05 16:57:09,363 [ERROR] Title extraction failed
+2026-06-05 16:57:20,887 [ERROR] Title extraction failed
+2026-06-05 16:57:28,723 [ERROR] process_sku error: Page.evaluate: Target page, context or browser has been closed
+2026-06-05 16:57:30,003 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 16:57:31,307 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 16:57:32,559 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 16:57:33,829 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 16:57:35,101 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 16:57:36,362 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 16:57:37,611 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-05 17:12:01,334 [ERROR] Title extraction failed
+2026-06-05 17:12:11,852 [ERROR] Title extraction failed
+2026-06-05 17:12:22,652 [ERROR] Title extraction failed
+2026-06-05 17:12:32,791 [ERROR] Title extraction failed
+2026-06-05 17:12:42,617 [ERROR] Title extraction failed
+2026-06-05 17:12:52,745 [ERROR] Title extraction failed
+2026-06-05 17:13:02,887 [ERROR] Title extraction failed
+2026-06-05 17:13:13,142 [ERROR] Title extraction failed
+2026-06-05 17:13:23,629 [ERROR] Title extraction failed
+2026-06-05 17:13:59,702 [ERROR] Reference failed
+2026-06-05 17:14:02,077 [ERROR] Reference failed
+2026-06-05 17:14:04,464 [ERROR] Reference failed
+2026-06-05 17:14:06,854 [ERROR] Reference failed
+2026-06-05 17:14:09,229 [ERROR] Reference failed
+2026-06-05 17:14:11,568 [ERROR] Reference failed
+2026-06-05 17:14:13,956 [ERROR] Reference failed
+2026-06-05 17:14:16,888 [ERROR] Reference failed
+2026-06-05 17:14:19,729 [ERROR] Reference failed
+2026-06-05 17:14:22,068 [ERROR] Reference failed
+2026-06-05 17:14:24,584 [ERROR] Reference failed
+2026-06-05 17:14:27,072 [ERROR] Reference failed
+2026-06-05 17:14:29,675 [ERROR] Reference failed
+2026-06-05 17:21:58,539 [ERROR] Reference failed
+2026-06-05 17:22:16,202 [ERROR] Reference failed
+2026-06-05 17:22:50,219 [ERROR] Reference failed
+2026-06-05 17:36:45,707 [ERROR] Title extraction failed
+2026-06-05 17:38:56,585 [ERROR] Reference failed
+2026-06-05 17:51:18,832 [ERROR] Title extraction failed
+2026-06-05 17:52:18,482 [ERROR] Title extraction failed
+2026-06-05 18:08:54,282 [ERROR] Title extraction failed
+2026-06-05 18:09:37,593 [ERROR] Title extraction failed
+2026-06-05 18:28:20,855 [WARNING] Title extraction failed for DS0020, retrying...
+2026-06-05 18:28:27,394 [ERROR] Title extraction failed for DS0020 after retry
+2026-06-05 18:29:14,459 [WARNING] Title extraction failed for DS0021, retrying...
+2026-06-05 18:29:20,467 [ERROR] Title extraction failed for DS0021 after retry
+2026-06-05 18:31:41,385 [WARNING] Title extraction failed for DS0024, retrying...
+2026-06-05 18:31:47,126 [ERROR] Title extraction failed for DS0024 after retry
+2026-06-05 18:32:58,923 [ERROR] Reference failed
+2026-06-05 18:35:22,760 [WARNING] Title extraction failed for DS0029, retrying...
+2026-06-05 18:35:28,660 [ERROR] Title extraction failed for DS0029 after retry
+2026-06-05 18:36:10,733 [WARNING] Title extraction failed for DS0030, retrying...
+2026-06-05 18:36:16,452 [ERROR] Title extraction failed for DS0030 after retry
+2026-06-05 18:36:58,453 [WARNING] Title extraction failed for DS0031, retrying...
+2026-06-05 18:37:04,238 [ERROR] Title extraction failed for DS0031 after retry
+2026-06-05 20:01:33,345 [ERROR] process_sku error: 'str' object has no attribute 'items'
+2026-06-05 20:02:22,904 [ERROR] process_sku error: 'str' object has no attribute 'items'
+2026-06-08 01:22:11,669 [WARNING] Title extraction failed for DS0035, retrying...
+2026-06-08 01:22:16,683 [ERROR] Title extraction failed for DS0035 after retry
+2026-06-08 01:22:41,006 [WARNING] Title extraction failed for DS0036, retrying...
+2026-06-08 01:22:46,019 [ERROR] Title extraction failed for DS0036 after retry
+2026-06-08 01:23:10,257 [ERROR] Reference failed
+2026-06-08 01:23:34,985 [WARNING] Title extraction failed for DS0038, retrying...
+2026-06-08 01:23:39,998 [ERROR] Title extraction failed for DS0038 after retry
+2026-06-08 01:24:04,534 [WARNING] Title extraction failed for DS0039, retrying...
+2026-06-08 01:24:09,553 [ERROR] Title extraction failed for DS0039 after retry
+2026-06-08 01:24:33,961 [WARNING] Title extraction failed for DS0040, retrying...
+2026-06-08 01:24:38,976 [ERROR] Title extraction failed for DS0040 after retry
+2026-06-08 01:25:03,145 [WARNING] Title extraction failed for DS0041, retrying...
+2026-06-08 01:25:08,154 [ERROR] Title extraction failed for DS0041 after retry
+2026-06-08 01:25:35,693 [WARNING] Title extraction failed for DS0042, retrying...
+2026-06-08 01:25:40,705 [ERROR] Title extraction failed for DS0042 after retry
+2026-06-08 01:32:08,225 [ERROR] Reference failed
+2026-06-08 01:47:49,986 [ERROR] Reference failed
+2026-06-08 01:51:25,523 [ERROR] Reference failed
+2026-06-08 01:51:34,127 [ERROR] Reference failed
+2026-06-08 01:51:35,938 [ERROR] Reference failed
+2026-06-08 01:51:37,427 [ERROR] Reference failed
+2026-06-08 01:51:40,747 [ERROR] Reference failed
+2026-06-08 01:51:42,557 [ERROR] Reference failed
+2026-06-08 01:51:45,108 [ERROR] Reference failed
+2026-06-08 01:51:48,750 [ERROR] Reference failed
+2026-06-08 01:51:49,709 [ERROR] Reference failed
+2026-06-08 01:51:52,065 [ERROR] Reference failed
+2026-06-08 01:51:55,820 [ERROR] Reference failed
+2026-06-08 01:51:58,852 [ERROR] Reference failed
+2026-06-08 01:52:01,438 [ERROR] Reference failed
+2026-06-08 01:52:05,365 [ERROR] Reference failed
+2026-06-08 01:52:08,447 [ERROR] Reference failed
+2026-06-08 01:52:08,874 [ERROR] Reference failed
+2026-06-08 01:52:12,190 [ERROR] Reference failed
+2026-06-08 01:52:22,609 [ERROR] Reference failed
+2026-06-08 01:52:34,098 [ERROR] Reference failed
+2026-06-08 01:52:43,601 [ERROR] Reference failed
+2026-06-08 01:52:52,815 [ERROR] Reference failed
+2026-06-08 01:53:02,027 [ERROR] Reference failed
+2026-06-08 01:53:11,258 [ERROR] Reference failed
+2026-06-08 01:53:18,469 [ERROR] Reference failed
+2026-06-08 01:53:25,652 [ERROR] Reference failed
+2026-06-08 01:53:32,845 [ERROR] Reference failed
+2026-06-08 01:53:41,083 [ERROR] Reference failed
+2026-06-08 01:53:49,258 [ERROR] Reference failed
+2026-06-08 01:53:56,417 [ERROR] Reference failed
+2026-06-08 17:19:32,247 [ERROR] Cannot find existing quoteEdit page after reference done
+2026-06-08 17:19:45,929 [ERROR] Cannot find existing quoteEdit page after reference done
+2026-06-08 17:25:46,408 [ERROR] Reference failed
+2026-06-08 17:28:07,404 [ERROR] Reference failed
+2026-06-08 17:32:45,572 [ERROR] Reference failed
+2026-06-08 17:32:47,843 [ERROR] Reference failed
+2026-06-08 17:32:50,104 [ERROR] Reference failed
+2026-06-08 17:32:52,368 [ERROR] Reference failed
+2026-06-08 17:32:54,635 [ERROR] Reference failed
+2026-06-08 17:32:56,909 [ERROR] Reference failed
+2026-06-08 17:32:59,209 [ERROR] Reference failed
+2026-06-08 17:33:01,509 [ERROR] Reference failed
+2026-06-08 17:33:03,776 [ERROR] Reference failed
+2026-06-08 17:33:06,055 [ERROR] Re-do reference failed
+2026-06-08 17:33:08,345 [ERROR] Re-do reference failed
+2026-06-08 17:33:10,659 [ERROR] Reference failed
+2026-06-08 17:33:12,951 [ERROR] Reference failed
+2026-06-08 17:33:15,216 [ERROR] Reference failed
+2026-06-08 17:33:17,474 [ERROR] Reference failed
+2026-06-08 17:33:19,743 [ERROR] Reference failed
+2026-06-08 17:33:22,008 [ERROR] Reference failed
+2026-06-08 17:33:24,270 [ERROR] Reference failed
+2026-06-08 17:33:26,542 [ERROR] Reference failed
+2026-06-08 17:33:28,812 [ERROR] Reference failed
+2026-06-08 17:44:40,902 [ERROR] process_sku error: Locator.click: Target page, context or browser has been closed
+Call log:
+  - waiting for locator(".ant-modal").first.locator("button").nth(1)
+    - locator resolved to <button type="button" class="css-1oz1bg8 ant-btn ant-btn-primary">…</button>
+  - attempting click action
+    - waiting for element to be visible, enabled and stable
+  - element was detached from the DOM, retrying
+
+2026-06-08 17:45:00,794 [ERROR] process_sku error: Locator.count: Connection closed while reading from the driver
+2026-06-08 17:45:01,950 [ERROR] Reference failed
+2026-06-08 17:45:02,122 [ERROR] process_sku error: BrowserType.connect_over_cdp: socket hang up
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:03,208 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:03,348 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:04,421 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:04,556 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:05,630 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:05,762 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:06,837 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:06,971 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:08,055 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:08,180 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:09,270 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:09,397 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:10,477 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:10,604 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:11,684 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:11,811 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:12,891 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:13,017 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:14,102 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:14,220 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:15,309 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:15,431 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:16,522 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:16,649 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:17,730 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:17,858 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:18,939 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:19,059 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:20,145 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:20,266 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:21,354 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:21,472 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:21,973 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:22,559 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:22,674 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:23,177 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:23,766 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:23,876 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:24,382 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:25,592 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:26,796 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:28,001 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:29,207 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:30,413 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:31,617 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:32,824 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:34,032 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:35,239 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:36,449 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:37,655 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:38,859 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:40,070 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:41,276 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:42,485 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:43,690 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:45:44,898 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:50:07,368 [ERROR] process_sku error: Locator.click: Target page, context or browser has been closed
+Call log:
+  - waiting for locator(".ant-modal").first.locator("button").nth(1)
+    - locator resolved to <button type="button" class="css-1oz1bg8 ant-btn ant-btn-primary">…</button>
+  - attempting click action
+    - waiting for element to be visible, enabled and stable
+  - element was detached from the DOM, retrying
+
+2026-06-08 17:50:26,253 [ERROR] Reference failed
+2026-06-08 17:50:37,658 [ERROR] process_sku error: Locator.click: Target page, context or browser has been closed
+Call log:
+  - waiting for locator(".ant-modal").first.locator("button").nth(1)
+
+2026-06-08 17:51:09,535 [ERROR] process_sku error: Locator.inner_text: Connection closed while reading from the driver
+2026-06-08 17:51:10,056 [ERROR] process_sku error: Locator.click: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("input[class*=skuAttrCode]").first
+    - locator resolved to <input maxlength="22" value="DS0003" class="hide-error skuAttrCode_2001 g-form-component hide-error skuAttrCode_2001"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div tabindex="-1" role="dialog" class="ant-modal-wrap" aria-labelledby="vcDialogTitle0">…</div> from <div>…</div> subtree intercepts pointer events
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div tabindex="-1" role="dialog" class="ant-modal-wrap" aria-labelledby="vcDialogTitle0">…</div> from <div>…</div> subtree intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    - waiting for element to be visible, enabled and stable
+    - element is visible, enabled and stable
+    - scrolling into view if needed
+    - done scrolling
+    - <div tabindex="-1" role="dialog" class="ant-modal-wrap" aria-labelledby="vcDialogTitle0">…</div> from <div>…</div> subtree intercepts pointer events
+  - retrying click action
+    - waiting 500ms
+
+2026-06-08 17:51:10,444 [ERROR] Reference failed
+2026-06-08 17:51:12,809 [ERROR] Reference failed
+2026-06-08 17:51:12,868 [ERROR] Reference failed
+2026-06-08 17:51:15,625 [ERROR] Reference failed
+2026-06-08 17:51:15,682 [ERROR] Reference failed
+2026-06-08 17:51:17,437 [ERROR] Reference failed
+2026-06-08 17:51:28,271 [ERROR] Reference failed
+2026-06-08 17:51:29,300 [ERROR] process_sku error: Locator.count: Target page, context or browser has been closed
+2026-06-08 17:51:53,756 [ERROR] Reference failed
+2026-06-08 17:51:59,330 [ERROR] process_sku error: Page.bring_to_front: Target page, context or browser has been closed
+2026-06-08 17:52:03,953 [ERROR] Reference failed
+2026-06-08 17:52:08,465 [ERROR] Reference failed
+2026-06-08 17:52:13,180 [ERROR] Reference failed
+2026-06-08 17:52:17,667 [ERROR] Reference failed
+2026-06-08 17:52:20,955 [ERROR] Reference failed
+2026-06-08 17:52:22,321 [ERROR] Reference failed
+2026-06-08 17:53:01,882 [ERROR] process_sku error: Locator.bounding_box: Connection closed while reading from the driver
+2026-06-08 17:53:02,030 [ERROR] process_sku error: Locator.bounding_box: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("input").nth(406)
+
+2026-06-08 17:53:03,092 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:53:03,241 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:53:04,300 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:53:04,445 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:53:05,510 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:53:05,650 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:53:06,730 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:53:06,870 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:53:07,936 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:53:08,075 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:53:09,147 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:53:09,284 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:53:10,361 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:53:10,490 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:53:11,569 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:53:11,695 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 17:53:12,777 [ERROR] process_sku error: BrowserType.connect_over_cdp: connect ECONNREFUSED 127.0.0.1:9222
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9222
+
+2026-06-08 18:07:52,859 [ERROR] Re-do reference failed
+2026-06-08 18:08:59,646 [ERROR] Reference failed
+2026-06-08 18:10:32,372 [ERROR] Reference failed
+2026-06-08 18:10:41,129 [ERROR] Reference failed
+2026-06-08 18:10:51,909 [ERROR] Reference failed
+2026-06-08 18:11:13,983 [ERROR] Reference failed
+2026-06-08 18:40:14,658 [ERROR] Reference failed
+2026-06-08 18:40:38,842 [ERROR] Reference failed
+2026-06-08 18:42:01,004 [ERROR] Reference failed
+2026-06-08 18:43:42,215 [ERROR] process_sku error: Locator.count: Target page, context or browser has been closed
+2026-06-08 18:43:47,384 [ERROR] Reference failed
+2026-06-08 18:44:07,622 [ERROR] process_sku error: Page.evaluate: Target page, context or browser has been closed
+2026-06-08 18:44:20,488 [ERROR] Reference failed
+2026-06-08 18:44:37,876 [ERROR] process_sku error: Page.evaluate: Target page, context or browser has been closed
+2026-06-08 18:44:47,366 [ERROR] Reference failed
+2026-06-08 18:44:56,792 [ERROR] Reference failed
+2026-06-08 18:45:13,915 [ERROR] process_sku error: Page.evaluate: Target page, context or browser has been closed
+2026-06-10 16:44:33,187 [ERROR] Reference failed
+2026-06-10 16:47:36,700 [WARNING] Title extraction failed for DS0082, retrying...
+2026-06-10 17:18:08,945 [ERROR] Reference failed
+2026-06-10 17:18:56,115 [ERROR] Re-do reference failed
+2026-06-10 20:51:09,691 [ERROR] Reference failed
+2026-06-10 20:51:45,556 [ERROR] Reference failed
+2026-06-10 20:52:20,654 [ERROR] Reference failed
+2026-06-10 20:52:57,377 [ERROR] Reference failed
+2026-06-10 20:53:34,410 [ERROR] Reference failed
+2026-06-10 21:18:42,760 [ERROR] Reference failed
+2026-06-10 21:20:57,768 [ERROR] Reference failed
+2026-06-10 21:23:38,448 [ERROR] Reference failed
+2026-06-10 21:55:46,309 [ERROR] Reference failed
+2026-06-10 21:55:48,866 [ERROR] Reference failed
+2026-06-10 21:55:51,413 [ERROR] Reference failed
+2026-06-10 21:55:53,964 [ERROR] Reference failed
+2026-06-10 21:55:56,515 [ERROR] Reference failed
+2026-06-10 21:56:33,393 [ERROR] Reference failed
+2026-06-10 21:56:35,935 [ERROR] Reference failed
+2026-06-10 21:57:10,817 [ERROR] Reference failed
+2026-06-10 21:57:47,313 [ERROR] Reference failed
+2026-06-10 21:58:24,468 [ERROR] Reference failed
+2026-06-10 21:59:02,209 [ERROR] Reference failed
+2026-06-10 21:59:38,083 [ERROR] Reference failed
+2026-06-10 22:00:13,579 [ERROR] Reference failed
+2026-06-10 22:00:48,450 [ERROR] Reference failed
+2026-06-10 22:18:33,727 [ERROR] Reference failed
+2026-06-10 22:23:18,457 [ERROR] Reference failed
+2026-06-10 22:23:18,473 [ERROR] Reference failed
+2026-06-10 22:40:58,925 [WARNING] Title extraction failed for DS0096, retrying...
+2026-06-10 22:42:04,233 [ERROR] Title extraction failed for DS0096 after retry
+2026-06-12 00:35:31,844 [WARNING] Title extraction failed for DS0096, retrying...
+2026-06-12 00:36:37,241 [ERROR] Title extraction failed for DS0096 after retry
+2026-06-12 00:38:49,142 [WARNING] Title extraction failed for DS0096, retrying...
+2026-06-12 00:39:54,521 [ERROR] Title extraction failed for DS0096 after retry
+2026-06-12 00:45:48,696 [WARNING] Title extraction failed for DS0096, retrying...
+2026-06-12 00:45:53,708 [ERROR] Title extraction failed for DS0096 after retry
+2026-06-12 00:46:04,140 [ERROR] Reference failed
+2026-06-12 00:55:06,614 [ERROR] Reference failed
+2026-06-12 00:55:43,125 [ERROR] Reference failed
+2026-06-12 00:57:43,621 [ERROR] Reference failed
+2026-06-12 01:50:21,230 [ERROR] Reference failed
+2026-06-12 01:57:13,128 [ERROR] Reference failed
+2026-06-12 14:15:35,830 [ERROR] Reference failed
+2026-06-12 14:15:39,731 [ERROR] Reference failed
+2026-06-12 14:15:43,638 [ERROR] Reference failed
+2026-06-12 14:15:47,585 [ERROR] Reference failed
+2026-06-12 14:15:51,537 [ERROR] Reference failed
+2026-06-12 14:15:55,510 [ERROR] Reference failed
+2026-06-12 14:15:59,552 [ERROR] Reference failed
+2026-06-12 14:16:03,546 [ERROR] Reference failed
+2026-06-12 14:16:07,585 [ERROR] Reference failed
+2026-06-12 14:16:11,971 [ERROR] Reference failed
+2026-06-12 21:17:15,265 [WARNING] Title extraction failed for DS0244, retrying...
+2026-06-12 21:17:35,617 [ERROR] Title extraction failed for DS0244 after retry
+2026-06-12 21:39:01,614 [ERROR] Reference failed
+2026-06-12 21:39:35,278 [ERROR] Reference failed
+2026-06-12 21:39:41,303 [ERROR] Reference failed
